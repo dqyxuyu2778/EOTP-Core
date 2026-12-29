@@ -1,0 +1,52 @@
+{
+  "jars": [
+    {
+      "identifier": {
+        "group": "dev.eotp.forks",
+        "artifact": "betterend-eotp"
+      },
+      "version": {
+        "range": "[1.0.0,1.0.1)",
+        "artifactVersion": "1.0.0"
+      },
+      "path": "META-INF/jarjar/BetterEnd-EOTP.jar",
+      "isObfuscated": false
+    },
+    {
+      "identifier": {
+        "group": "dev.eotp.forks",
+        "artifact": "betternether-eotp"
+      },
+      "version": {
+        "range": "[1.0.0,1.0.1)",
+        "artifactVersion": "1.0.0"
+      },
+      "path": "META-INF/jarjar/BetterNether-EOTP.jar",
+      "isObfuscated": false
+    },
+    {
+      "identifier": {
+        "group": "dev.eotp.forks",
+        "artifact": "edenring-eotp"
+      },
+      "version": {
+        "range": "[1.0.0,1.0.1)",
+        "artifactVersion": "1.0.0"
+      },
+      "path": "META-INF/jarjar/Eden Ring-EOTP.jar",
+      "isObfuscated": false
+    },
+    {
+      "identifier": {
+        "group": "dev.eotp.forks",
+        "artifact": "moreplanets-eotp"
+      },
+      "version": {
+        "range": "[0.3.7-dev,0.3.8)",
+        "artifactVersion": "0.3.7-dev"
+      },
+      "path": "META-INF/jarjar/MorePlanets-EOTP.jar",
+      "isObfuscated": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.integration.mining.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InfiniteReservoirMixin",
+    "AmbrosiumDownflowMixin"
+  ],
+  "client": [
+    "ReservoirSurveyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

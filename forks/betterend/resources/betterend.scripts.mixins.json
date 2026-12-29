@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.eotp.forks.betterend.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DimensionScriptsMixin", "AuthoredResourcesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

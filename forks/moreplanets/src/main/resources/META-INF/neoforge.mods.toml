@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT; FiniteGasBlock: LGPL-2.1-only"
+[[mods]]
+modId="moreplanets"
+version="0.3.7-dev"
+displayName="More Planets_EOTP"
+authors="Wasinthorn Suksri (original), EOTP adaptation"
+description="Unofficial More Planets adaptation for Stellaris; Galacticraft-dependent machines deferred. Development candidate, runtime acceptance pending."
+[[dependencies.moreplanets]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,21.2)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.moreplanets]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.moreplanets]]
+modId="stellaris"
+type="required"
+versionRange="[1.4.25,1.5)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="moreplanets.mixins.json"
+
+[[dependencies.moreplanets]]
+modId="curios"
+type="optional"
+versionRange="[9,)"
+ordering="AFTER"
+side="BOTH"

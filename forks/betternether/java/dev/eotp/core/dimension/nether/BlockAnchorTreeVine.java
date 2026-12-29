@@ -1,0 +1,81 @@
+package dev.eotp.core.dimension.nether;
+import dev.eotp.core.dimension.ecology.nether.NetherBlocksHelper;
+import net.minecraft.world.level.block.*;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+import net.minecraft.world.level.LevelAccessor;
+
+public class BlockAnchorTreeVine extends Block {
+    protected static final VoxelShape SHAPE_SELECTION = Block.box(4, 0, 4, 12, 16, 12);
+    public static final net.minecraft.world.level.block.state.properties.Property<String> SHAPE = dev.eotp.core.dimension.ecology.BlocksHelper.SHAPE;
+
+    public BlockAnchorTreeVine() {
+        super(Properties.ofFullCopy(Blocks.VINE).noCollission().mapColor(MapColor.COLOR_GREEN)
+                .noLootTable()
+                .lightLevel(BlockAnchorTreeVine::getLuminance));
+    }
+
+    protected static int getLuminance(BlockState blockState) {
+        return blockState.getOptionalValue(SHAPE).map(s -> s.equals("bottom") ? 15 : 0).orElse(0);
+    }
+
+    public BlockBehaviour.OffsetType getOffsetType() {
+        return BlockBehaviour.OffsetType.XZ;
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> stateManager) {
+        stateManager.add(SHAPE);
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState state, BlockGetter view, BlockPos pos, CollisionContext ePos) {
+        Vec3 vec3d = state.getOffset(view, pos);
+        return SHAPE_SELECTION.move(vec3d.x, vec3d.y, vec3d.z);
+    }
+
+    public float getShadeBrightness(BlockState state, BlockGetter view, BlockPos pos) {
+        return 1.0F;
+    }
+
+    public boolean propagatesSkylightDown(BlockState state) {
+        return true;
+    }
+
+    @Override
+    public BlockState updateShape(
+            BlockState state,
+            Direction facing,
+            BlockState neighborState,
+            LevelAccessor world,
+            BlockPos pos,
+            BlockPos neighborPos
+    ) {
+        Block up = world.getBlockState(pos.above()).getBlock();
+        BlockState upState = world.getBlockState(pos.above());
+        if (up != this && !upState.is(BlockTags.LEAVES) && up != Blocks.NETHERRACK)
+            return Blocks.AIR.defaultBlockState();
+        else
+            return state;
+    }
+
+    @Override
+    public ItemStack getCloneItemStack(LevelReader world, BlockPos pos, BlockState state) {
+        return new ItemStack(NetherBlocksHelper.block("betternether:betternether/anchor_tree_leaves"));
+    }
+}

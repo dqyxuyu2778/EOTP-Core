@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.compat.aurora.ae",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SourceKeyFactory",
+    "SourceIdentityMixin",
+    "SourceCodecMixin",
+    "SourceCellMixin",
+    "ImportMixin",
+    "ExportMixin",
+    "ExternalMixin",
+    "JarItemMixin"
+  ],
+  "client": [
+    "SourceArtMixin",
+    "SourceCellTooltipMixin"
+  ]
+}

@@ -1,0 +1,177 @@
+package dev.eotp.core.dimension.eden.entities;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.game.ClientGamePacketListener;
+import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;
+import net.minecraft.network.syncher.EntityDataAccessor;
+import net.minecraft.network.syncher.EntityDataSerializers;
+import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerEntity;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.decoration.HangingEntity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.GameRules;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
+import org.jetbrains.annotations.Nullable;
+import dev.eotp.core.dimension.eden.paintings.EdenPaintings;
+import dev.eotp.core.dimension.eden.paintings.PaintingInfo;
+import dev.eotp.core.dimension.eden.EdenDevices;
+
+
+import java.util.List;
+import java.util.concurrent.atomic.AtomicInteger;
+
+public class EdenPainting extends HangingEntity {
+	private static final EntityDataAccessor<Integer> DATA_RAW_ID = SynchedEntityData.defineId(EdenPainting.class, EntityDataSerializers.INT);
+	private PaintingInfo info = EdenPaintings.getPainting(0);
+	
+	public EdenPainting(EntityType<EdenPainting> entityType, Level level) {
+		super(entityType, level);
+	}
+	
+	public EdenPainting(Level level, BlockPos blockPos, Direction direction) {
+		this(EdenDevices.PAINTING.get(), level);
+		this.pos = blockPos;
+		
+		AtomicInteger cells = new AtomicInteger();
+		List<PaintingInfo> paintings = EdenPaintings.getPaintings().stream().filter(info -> {
+			this.info = info;
+			this.setDirection(direction);
+			int c = info.getCells();
+			if (this.survives()) {
+				if (c > cells.get()) cells.set(c);
+				return true;
+			}
+			return false;
+		}).toList();
+		
+		paintings = paintings.stream().filter(info -> info.getCells() >= cells.get()).toList();
+		
+		if (!paintings.isEmpty()) {
+			this.info = paintings.get(random.nextInt(paintings.size()));
+		}
+		
+		this.setDirection(direction);
+		this.updateData();
+	}
+	
+	public EdenPainting(Level level, BlockPos pos, Direction direction, PaintingInfo info) {
+		this(EdenDevices.PAINTING.get(), level);
+		this.setDirection(direction);
+		this.info = info;
+		this.pos = pos;
+		this.updateData();
+	}
+	
+	public PaintingInfo getPainting() {
+		return info;
+	}
+	
+	private void updateData() {
+		this.getEntityData().set(DATA_RAW_ID, info.getRawID());
+	}
+	
+	@Override
+	public boolean canCollideWith(Entity entity) {
+		return false;
+	}
+	
+	@Override
+	public void moveTo(double d, double e, double f, float g, float h) {
+		this.setPos(d, e, f);
+	}
+	
+	@Override
+	protected void defineSynchedData(SynchedEntityData.Builder builder) {
+		builder.define(DATA_RAW_ID, 0);
+	}
+
+	@Override
+	protected AABB calculateBoundingBox(BlockPos pos, Direction direction) {
+		Vec3 center = Vec3.atCenterOf(pos).relative(direction, -0.46875);
+		Vec3 start = center.relative(direction.getCounterClockWise(), offsetForPaintingSize(getWidth())).relative(Direction.UP, offsetForPaintingSize(getHeight()));
+		double sizeX = direction.getAxis() == Direction.Axis.X ? 0.0625 : (getWidth() / 16.0);
+		double sizeY = getHeight() / 16.0;
+		double sizeZ = direction.getAxis() == Direction.Axis.Z ? 0.0625 : getWidth() / 16.0;
+		return AABB.ofSize(start, sizeX, sizeY, sizeZ);
+	}
+
+	private static double offsetForPaintingSize(int size) {
+		return (size / 16) % 2 == 0 ? 0.5 : 0.0;
+	}
+	
+	@Override
+	public void onSyncedDataUpdated(EntityDataAccessor<?> entityDataAccessor) {
+		super.onSyncedDataUpdated(entityDataAccessor);
+		info = EdenPaintings.getPainting(this.getEntityData().get(DATA_RAW_ID));
+		this.recalculateBoundingBox();
+	}
+	
+	@Override
+	public void addAdditionalSaveData(CompoundTag compoundTag) {
+		super.addAdditionalSaveData(compoundTag);
+		compoundTag.putString("PaintingInfo", info.getId().toString());
+		compoundTag.putInt("Facing", this.direction.get2DDataValue());
+	}
+	
+	@Override
+	public void readAdditionalSaveData(CompoundTag compoundTag) {
+		super.readAdditionalSaveData(compoundTag);
+		this.info = EdenPaintings.getPainting(ResourceLocation.tryParse(compoundTag.getString("PaintingInfo")));
+		this.setDirection(Direction.from2DDataValue(compoundTag.getInt("Facing")));
+		this.updateData();
+	}
+	
+	@Override
+	public void dropItem(@Nullable Entity entity) {
+		if (!this.level().getGameRules().getBoolean(GameRules.RULE_DOENTITYDROPS)) {
+			return;
+		}
+		this.playSound(SoundEvents.PAINTING_BREAK, 1.0f, 1.0f);
+		if (entity instanceof Player) {
+			Player player = (Player)entity;
+			if (player.getAbilities().instabuild) {
+				return;
+			}
+		}
+		this.spawnAtLocation(EdenDevices.DECORATION.get());
+	}
+	
+	@Override
+	public ItemStack getPickResult() {
+		return new ItemStack(EdenDevices.DECORATION.get());
+	}
+	
+	@Override
+	public void playPlacementSound() {
+		this.playSound(SoundEvents.PAINTING_PLACE, 1.0f, 1.0f);
+	}
+	
+	public int getWidth() {
+		return info == null ? 16 : info.getWidth();
+	}
+
+	public int getHeight() {
+		return info == null ? 16 : info.getHeight();
+	}
+
+	@Override
+	public Packet<ClientGamePacketListener> getAddEntityPacket(ServerEntity entity) {
+		return new ClientboundAddEntityPacket(this, entity, this.direction.get2DDataValue());
+	}
+	
+	@Override
+	public void recreateFromPacket(ClientboundAddEntityPacket packet) {
+		super.recreateFromPacket(packet);
+		this.setDirection(Direction.from2DDataValue(packet.getData()));
+	}
+}

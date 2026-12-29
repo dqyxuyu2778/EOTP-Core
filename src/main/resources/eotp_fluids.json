@@ -1,0 +1,2324 @@
+[
+  {
+    "id": "drink_avaritia_delight_furious_cocktail",
+    "kind": "drink",
+    "color": 13408630,
+    "sourceItem": "avaritia_delight:furious_cocktail"
+  },
+  {
+    "id": "drink_avaritia_delight_how_did_we_get_here",
+    "kind": "drink",
+    "color": 9664204,
+    "sourceItem": "avaritia_delight:how_did_we_get_here"
+  },
+  {
+    "id": "drink_avaritia_delight_infinity_flowers_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "avaritia_delight:infinity_flowers_tea"
+  },
+  {
+    "id": "drink_avaritia_delight_infinity_milk",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "avaritia_delight:infinity_milk"
+  },
+  {
+    "id": "drink_dungeonsdelight_bloody_mary",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "dungeonsdelight:bloody_mary"
+  },
+  {
+    "id": "drink_dungeonsdelight_ghastly_spirits",
+    "kind": "drink",
+    "color": 13404790,
+    "sourceItem": "dungeonsdelight:ghastly_spirits"
+  },
+  {
+    "id": "drink_dungeonsdelight_liveroot_beer",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "dungeonsdelight:liveroot_beer"
+  },
+  {
+    "id": "drink_dungeonsdelight_necronog",
+    "kind": "drink",
+    "color": 10538102,
+    "sourceItem": "dungeonsdelight:necronog"
+  },
+  {
+    "id": "drink_dungeonsdelight_putrid_spice_latte",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "dungeonsdelight:putrid_spice_latte"
+  },
+  {
+    "id": "drink_dungeonsdelight_skyberry_brew",
+    "kind": "drink",
+    "color": 7771596,
+    "sourceItem": "dungeonsdelight:skyberry_brew"
+  },
+  {
+    "id": "drink_dungeonsdelight_spider_bubble_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "dungeonsdelight:spider_bubble_tea"
+  },
+  {
+    "id": "drink_dungeonsdelight_spider_extract",
+    "kind": "drink",
+    "color": 13399734,
+    "sourceItem": "dungeonsdelight:spider_extract"
+  },
+  {
+    "id": "drink_dungeonsdelight_taro_milk_tea",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "dungeonsdelight:taro_milk_tea"
+  },
+  {
+    "id": "drink_dungeonsdelight_trial_freakshake",
+    "kind": "drink",
+    "color": 13410166,
+    "sourceItem": "dungeonsdelight:trial_freakshake"
+  },
+  {
+    "id": "drink_farmers_spell_arcane_cocoa",
+    "kind": "drink",
+    "color": 7424562,
+    "sourceItem": "farmers_spell:arcane_cocoa"
+  },
+  {
+    "id": "drink_farmers_spell_butter_beer",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "farmers_spell:butter_beer"
+  },
+  {
+    "id": "drink_farmers_spell_evasion_milk",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "farmers_spell:evasion_milk"
+  },
+  {
+    "id": "drink_farmers_spell_goodberry_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "farmers_spell:goodberry_juice"
+  },
+  {
+    "id": "drink_farmers_spell_holy_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "farmers_spell:holy_milkshake"
+  },
+  {
+    "id": "drink_farmers_spell_ink_beer",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "farmers_spell:ink_beer"
+  },
+  {
+    "id": "drink_farmers_spell_mozhao",
+    "kind": "drink",
+    "color": 8681164,
+    "sourceItem": "farmers_spell:mozhao"
+  },
+  {
+    "id": "drink_farmers_spell_pumpkin_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "farmers_spell:pumpkin_juice"
+  },
+  {
+    "id": "drink_farmersdelight_apple_cider",
+    "kind": "drink",
+    "color": 13409654,
+    "sourceItem": "farmersdelight:apple_cider"
+  },
+  {
+    "id": "drink_farmersdelight_hot_cocoa",
+    "kind": "drink",
+    "color": 7424562,
+    "sourceItem": "farmersdelight:hot_cocoa"
+  },
+  {
+    "id": "drink_farmersdelight_melon_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "farmersdelight:melon_juice"
+  },
+  {
+    "id": "drink_fruitsdelight_bellini_cocktail",
+    "kind": "drink",
+    "color": 13411958,
+    "sourceItem": "fruitsdelight:bellini_cocktail"
+  },
+  {
+    "id": "drink_fruitsdelight_hamimelon_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "fruitsdelight:hamimelon_juice"
+  },
+  {
+    "id": "drink_fruitsdelight_hawberry_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "fruitsdelight:hawberry_tea"
+  },
+  {
+    "id": "drink_fruitsdelight_kiwi_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "fruitsdelight:kiwi_juice"
+  },
+  {
+    "id": "drink_fruitsdelight_lemon_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "fruitsdelight:lemon_juice"
+  },
+  {
+    "id": "drink_fruitsdelight_lychee_cherry_tea",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "fruitsdelight:lychee_cherry_tea"
+  },
+  {
+    "id": "drink_fruitsdelight_mango_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "fruitsdelight:mango_milkshake"
+  },
+  {
+    "id": "drink_fruitsdelight_mango_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "fruitsdelight:mango_tea"
+  },
+  {
+    "id": "drink_fruitsdelight_mangosteen_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "fruitsdelight:mangosteen_tea"
+  },
+  {
+    "id": "drink_fruitsdelight_orange_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "fruitsdelight:orange_juice"
+  },
+  {
+    "id": "drink_fruitsdelight_peach_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "fruitsdelight:peach_tea"
+  },
+  {
+    "id": "drink_fruitsdelight_pear_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "fruitsdelight:pear_juice"
+  },
+  {
+    "id": "drink_goetydelight_boiling_blood_brew",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "goetydelight:boiling_blood_brew"
+  },
+  {
+    "id": "drink_goetydelight_grape_slush",
+    "kind": "drink",
+    "color": 9261468,
+    "sourceItem": "goetydelight:grape_slush"
+  },
+  {
+    "id": "drink_goetydelight_liquid_void_tea_drink",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "goetydelight:liquid_void_tea_drink"
+  },
+  {
+    "id": "drink_goetydelight_ominous_ramune",
+    "kind": "drink",
+    "color": 13404022,
+    "sourceItem": "goetydelight:ominous_ramune"
+  },
+  {
+    "id": "drink_goetydelight_pure_drink",
+    "kind": "drink",
+    "color": 11258998,
+    "sourceItem": "goetydelight:pure_drink"
+  },
+  {
+    "id": "drink_goetydelight_raki",
+    "kind": "drink",
+    "color": 13399753,
+    "sourceItem": "goetydelight:raki"
+  },
+  {
+    "id": "drink_goetydelight_ruby_syrup",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "goetydelight:ruby_syrup"
+  },
+  {
+    "id": "drink_goetydelight_skull_shot",
+    "kind": "drink",
+    "color": 13399740,
+    "sourceItem": "goetydelight:skull_shot"
+  },
+  {
+    "id": "drink_goetydelight_spider_egg_bubble_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "goetydelight:spider_egg_bubble_tea"
+  },
+  {
+    "id": "drink_goetydelight_tainted_drink",
+    "kind": "drink",
+    "color": 7766988,
+    "sourceItem": "goetydelight:tainted_drink"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_brandy",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_brandy"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_carignan",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_carignan"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_champagne",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_champagne"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_grape_wine",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_grape_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_sakura_wine",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_sakura_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_vodka",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_blood_whiskey",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:blood_whiskey"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_courtyard_blood_brew",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:courtyard_blood_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_eternal_night_crimson",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:eternal_night_crimson"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_hunter_drink",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:hunter_drink"
+  },
+  {
+    "id": "drink_kaleidoscope_bloodwine_sinmark_crimson",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_bloodwine:sinmark_crimson"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_abyss",
+    "kind": "drink",
+    "color": 9270988,
+    "sourceItem": "kaleidoscope_dim_wine:abyss"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_abyssal_porter",
+    "kind": "drink",
+    "color": 8440950,
+    "sourceItem": "kaleidoscope_dim_wine:abyssal_porter"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_aurora",
+    "kind": "drink",
+    "color": 13094006,
+    "sourceItem": "kaleidoscope_dim_wine:aurora"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_beeswax_honey_wine",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:beeswax_honey_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_black_bone_lafite",
+    "kind": "drink",
+    "color": 10712780,
+    "sourceItem": "kaleidoscope_dim_wine:black_bone_lafite"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_blaze_martell",
+    "kind": "drink",
+    "color": 12373110,
+    "sourceItem": "kaleidoscope_dim_wine:blaze_martell"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_blazing_sun",
+    "kind": "drink",
+    "color": 8287948,
+    "sourceItem": "kaleidoscope_dim_wine:blazing_sun"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_blood_moon",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_dim_wine:blood_moon"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_budweiser_beer",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:budweiser_beer"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_cave_glowbrew",
+    "kind": "drink",
+    "color": 11324534,
+    "sourceItem": "kaleidoscope_dim_wine:cave_glowbrew"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_chorus_cognac",
+    "kind": "drink",
+    "color": 9261468,
+    "sourceItem": "kaleidoscope_dim_wine:chorus_cognac"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_crimson_crescendo",
+    "kind": "drink",
+    "color": 9598668,
+    "sourceItem": "kaleidoscope_dim_wine:crimson_crescendo"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_dawnlight_dew",
+    "kind": "drink",
+    "color": 13356150,
+    "sourceItem": "kaleidoscope_dim_wine:dawnlight_dew"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_dead_end_spittle",
+    "kind": "drink",
+    "color": 12613324,
+    "sourceItem": "kaleidoscope_dim_wine:dead_end_spittle"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_deep_freeze",
+    "kind": "drink",
+    "color": 10341494,
+    "sourceItem": "kaleidoscope_dim_wine:deep_freeze"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_divine_embryo_port",
+    "kind": "drink",
+    "color": 13399671,
+    "sourceItem": "kaleidoscope_dim_wine:divine_embryo_port"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_divine_energy_mist",
+    "kind": "drink",
+    "color": 13399740,
+    "sourceItem": "kaleidoscope_dim_wine:divine_energy_mist"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_divine_offering_brew",
+    "kind": "drink",
+    "color": 7770060,
+    "sourceItem": "kaleidoscope_dim_wine:divine_offering_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_divinity",
+    "kind": "drink",
+    "color": 13399751,
+    "sourceItem": "kaleidoscope_dim_wine:divinity"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_draconic_blood_wine",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_dim_wine:draconic_blood_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_dragons_breath_brandy",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:dragons_breath_brandy"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_druids_secret_brew",
+    "kind": "drink",
+    "color": 9620598,
+    "sourceItem": "kaleidoscope_dim_wine:druids_secret_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_eclipse",
+    "kind": "drink",
+    "color": 7767500,
+    "sourceItem": "kaleidoscope_dim_wine:eclipse"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_embereye",
+    "kind": "drink",
+    "color": 7785658,
+    "sourceItem": "kaleidoscope_dim_wine:embereye"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_end_starlight",
+    "kind": "drink",
+    "color": 13399692,
+    "sourceItem": "kaleidoscope_dim_wine:end_starlight"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_ethereal_noble",
+    "kind": "drink",
+    "color": 8681164,
+    "sourceItem": "kaleidoscope_dim_wine:ethereal_noble"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_fanta",
+    "kind": "drink",
+    "color": 7785656,
+    "sourceItem": "kaleidoscope_dim_wine:fanta"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_forgotten_margarita",
+    "kind": "drink",
+    "color": 7780556,
+    "sourceItem": "kaleidoscope_dim_wine:forgotten_margarita"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_frostvein_beastblood",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_dim_wine:frostvein_beastblood"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_giants_hymn",
+    "kind": "drink",
+    "color": 13399670,
+    "sourceItem": "kaleidoscope_dim_wine:giants_hymn"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_gingerbread_warmer",
+    "kind": "drink",
+    "color": 13399744,
+    "sourceItem": "kaleidoscope_dim_wine:gingerbread_warmer"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_goblins_stash",
+    "kind": "drink",
+    "color": 13399704,
+    "sourceItem": "kaleidoscope_dim_wine:goblins_stash"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_gravitite_drunk",
+    "kind": "drink",
+    "color": 9751670,
+    "sourceItem": "kaleidoscope_dim_wine:gravitite_drunk"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_healing_elixir",
+    "kind": "drink",
+    "color": 11717750,
+    "sourceItem": "kaleidoscope_dim_wine:healing_elixir"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_honeythorn_mead",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:honeythorn_mead"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_lunar_eclipse",
+    "kind": "drink",
+    "color": 12504182,
+    "sourceItem": "kaleidoscope_dim_wine:lunar_eclipse"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_magma_royal_salute",
+    "kind": "drink",
+    "color": 13399693,
+    "sourceItem": "kaleidoscope_dim_wine:magma_royal_salute"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_moorglow_birds_song",
+    "kind": "drink",
+    "color": 13407094,
+    "sourceItem": "kaleidoscope_dim_wine:moorglow_birds_song"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_pepsi",
+    "kind": "drink",
+    "color": 8965238,
+    "sourceItem": "kaleidoscope_dim_wine:pepsi"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_perennial_frost",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "kaleidoscope_dim_wine:perennial_frost"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_phantom_dream_bubble",
+    "kind": "drink",
+    "color": 7785597,
+    "sourceItem": "kaleidoscope_dim_wine:phantom_dream_bubble"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_pollen_nectar",
+    "kind": "drink",
+    "color": 7777740,
+    "sourceItem": "kaleidoscope_dim_wine:pollen_nectar"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_rangers_satchel",
+    "kind": "drink",
+    "color": 7783884,
+    "sourceItem": "kaleidoscope_dim_wine:rangers_satchel"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_royal_honey_brew",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:royal_honey_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_silent_sherry",
+    "kind": "drink",
+    "color": 7764172,
+    "sourceItem": "kaleidoscope_dim_wine:silent_sherry"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_snakeskin_liqueur",
+    "kind": "drink",
+    "color": 11914358,
+    "sourceItem": "kaleidoscope_dim_wine:snakeskin_liqueur"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_sprite",
+    "kind": "drink",
+    "color": 13399694,
+    "sourceItem": "kaleidoscope_dim_wine:sprite"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_stagcall_monsoon",
+    "kind": "drink",
+    "color": 7785620,
+    "sourceItem": "kaleidoscope_dim_wine:stagcall_monsoon"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_star_trail",
+    "kind": "drink",
+    "color": 7785661,
+    "sourceItem": "kaleidoscope_dim_wine:star_trail"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_sweet_crystal_honey",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_dim_wine:sweet_crystal_honey"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_swet_fizz",
+    "kind": "drink",
+    "color": 9817206,
+    "sourceItem": "kaleidoscope_dim_wine:swet_fizz"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_thornheart",
+    "kind": "drink",
+    "color": 13399710,
+    "sourceItem": "kaleidoscope_dim_wine:thornheart"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_unbound_skyborn",
+    "kind": "drink",
+    "color": 10603638,
+    "sourceItem": "kaleidoscope_dim_wine:unbound_skyborn"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_wart_hennessy",
+    "kind": "drink",
+    "color": 10275958,
+    "sourceItem": "kaleidoscope_dim_wine:wart_hennessy"
+  },
+  {
+    "id": "drink_kaleidoscope_dim_wine_wind_trace",
+    "kind": "drink",
+    "color": 12242038,
+    "sourceItem": "kaleidoscope_dim_wine:wind_trace"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_allium_garden",
+    "kind": "drink",
+    "color": 13399689,
+    "sourceItem": "kaleidoscope_tavern:allium_garden"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_bloody_mary",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_tavern:bloody_mary"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_brandy",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_tavern:brandy"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_brass_heart",
+    "kind": "drink",
+    "color": 10319564,
+    "sourceItem": "kaleidoscope_tavern:brass_heart"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_carignan",
+    "kind": "drink",
+    "color": 7773388,
+    "sourceItem": "kaleidoscope_tavern:carignan"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_champagne",
+    "kind": "drink",
+    "color": 13399742,
+    "sourceItem": "kaleidoscope_tavern:champagne"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_depth_charge",
+    "kind": "drink",
+    "color": 13416054,
+    "sourceItem": "kaleidoscope_tavern:depth_charge"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_emerald",
+    "kind": "drink",
+    "color": 13399709,
+    "sourceItem": "kaleidoscope_tavern:emerald"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_glowflower_brew",
+    "kind": "drink",
+    "color": 7768780,
+    "sourceItem": "kaleidoscope_tavern:glowflower_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_godfather",
+    "kind": "drink",
+    "color": 7785604,
+    "sourceItem": "kaleidoscope_tavern:godfather"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_grasshopper",
+    "kind": "drink",
+    "color": 11586678,
+    "sourceItem": "kaleidoscope_tavern:grasshopper"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_honey_wine",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_tavern:honey_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_ice_wine",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "kaleidoscope_tavern:ice_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_luminous_bride",
+    "kind": "drink",
+    "color": 9139916,
+    "sourceItem": "kaleidoscope_tavern:luminous_bride"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_madame_shexiang",
+    "kind": "drink",
+    "color": 12809932,
+    "sourceItem": "kaleidoscope_tavern:madame_shexiang"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_miners_star",
+    "kind": "drink",
+    "color": 13399694,
+    "sourceItem": "kaleidoscope_tavern:miners_star"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_mojito",
+    "kind": "drink",
+    "color": 11521142,
+    "sourceItem": "kaleidoscope_tavern:mojito"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_mother_snow",
+    "kind": "drink",
+    "color": 9270988,
+    "sourceItem": "kaleidoscope_tavern:mother_snow"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_nether_special",
+    "kind": "drink",
+    "color": 13409910,
+    "sourceItem": "kaleidoscope_tavern:nether_special"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_plum_wine",
+    "kind": "drink",
+    "color": 12045430,
+    "sourceItem": "kaleidoscope_tavern:plum_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_polaris_sweet_white",
+    "kind": "drink",
+    "color": 7785664,
+    "sourceItem": "kaleidoscope_tavern:polaris_sweet_white"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_red_queen",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_tavern:red_queen"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_riesling_dry_white",
+    "kind": "drink",
+    "color": 7785600,
+    "sourceItem": "kaleidoscope_tavern:riesling_dry_white"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_rum",
+    "kind": "drink",
+    "color": 11324534,
+    "sourceItem": "kaleidoscope_tavern:rum"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sakura_wine",
+    "kind": "drink",
+    "color": 7769292,
+    "sourceItem": "kaleidoscope_tavern:sakura_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sauvignon_blanc_dry_white",
+    "kind": "drink",
+    "color": 13399682,
+    "sourceItem": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_screwdriver",
+    "kind": "drink",
+    "color": 7785648,
+    "sourceItem": "kaleidoscope_tavern:screwdriver"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sculk_special",
+    "kind": "drink",
+    "color": 12416716,
+    "sourceItem": "kaleidoscope_tavern:sculk_special"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sherry",
+    "kind": "drink",
+    "color": 10974924,
+    "sourceItem": "kaleidoscope_tavern:sherry"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sunset_glow",
+    "kind": "drink",
+    "color": 11040460,
+    "sourceItem": "kaleidoscope_tavern:sunset_glow"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_sweet_berry_wine",
+    "kind": "drink",
+    "color": 7829196,
+    "sourceItem": "kaleidoscope_tavern:sweet_berry_wine"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_vodka",
+    "kind": "drink",
+    "color": 7785600,
+    "sourceItem": "kaleidoscope_tavern:vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_whiskey",
+    "kind": "drink",
+    "color": 14065986,
+    "sourceItem": "kaleidoscope_tavern:whiskey"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_white_lady",
+    "kind": "drink",
+    "color": 7785610,
+    "sourceItem": "kaleidoscope_tavern:white_lady"
+  },
+  {
+    "id": "drink_kaleidoscope_tavern_wine",
+    "kind": "drink",
+    "color": 13203148,
+    "sourceItem": "kaleidoscope_tavern:wine"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_cave_firefly_brew",
+    "kind": "drink",
+    "color": 8484556,
+    "sourceItem": "kaleidoscope_twilight:cave_firefly_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_deer_song",
+    "kind": "drink",
+    "color": 7785663,
+    "sourceItem": "kaleidoscope_twilight:deer_song"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_druid_secret_brew",
+    "kind": "drink",
+    "color": 13399676,
+    "sourceItem": "kaleidoscope_twilight:druid_secret_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_ember_eye",
+    "kind": "drink",
+    "color": 11237068,
+    "sourceItem": "kaleidoscope_twilight:ember_eye"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_giant_spirit",
+    "kind": "drink",
+    "color": 7785621,
+    "sourceItem": "kaleidoscope_twilight:giant_spirit"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_glacier_frost_dew",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "kaleidoscope_twilight:glacier_frost_dew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_glowing_night_bird_song",
+    "kind": "drink",
+    "color": 13411702,
+    "sourceItem": "kaleidoscope_twilight:glowing_night_bird_song"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_ice_crystal_frost_dew",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "kaleidoscope_twilight:ice_crystal_frost_dew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_magic_bean_brew",
+    "kind": "drink",
+    "color": 13399746,
+    "sourceItem": "kaleidoscope_twilight:magic_bean_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_nature_spirit",
+    "kind": "drink",
+    "color": 7785639,
+    "sourceItem": "kaleidoscope_twilight:nature_spirit"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_snake_skin_liquor",
+    "kind": "drink",
+    "color": 13415286,
+    "sourceItem": "kaleidoscope_twilight:snake_skin_liquor"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_thorn_heart",
+    "kind": "drink",
+    "color": 7785597,
+    "sourceItem": "kaleidoscope_twilight:thorn_heart"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_twilight_dew",
+    "kind": "drink",
+    "color": 13418614,
+    "sourceItem": "kaleidoscope_twilight:twilight_dew"
+  },
+  {
+    "id": "drink_kaleidoscope_twilight_witchcraft_secret_brew",
+    "kind": "drink",
+    "color": 10581708,
+    "sourceItem": "kaleidoscope_twilight:witchcraft_secret_brew"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_absolut_vodka",
+    "kind": "drink",
+    "color": 10188492,
+    "sourceItem": "kaleidoscope_world_liquor:absolut_vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_around_the_world",
+    "kind": "drink",
+    "color": 12831862,
+    "sourceItem": "kaleidoscope_world_liquor:around_the_world"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_bacardi_carta_blanca",
+    "kind": "drink",
+    "color": 10734710,
+    "sourceItem": "kaleidoscope_world_liquor:bacardi_carta_blanca"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_bamboo_leaf_green_liquor",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_bombay_sapphire_gin",
+    "kind": "drink",
+    "color": 13399735,
+    "sourceItem": "kaleidoscope_world_liquor:bombay_sapphire_gin"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_cool_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "kaleidoscope_world_liquor:cool_tea"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_dassai",
+    "kind": "drink",
+    "color": 12154572,
+    "sourceItem": "kaleidoscope_world_liquor:dassai"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_gin_tonic",
+    "kind": "drink",
+    "color": 7773132,
+    "sourceItem": "kaleidoscope_world_liquor:gin_tonic"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_highball",
+    "kind": "drink",
+    "color": 13421174,
+    "sourceItem": "kaleidoscope_world_liquor:highball"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_jack_daniel",
+    "kind": "drink",
+    "color": 13399733,
+    "sourceItem": "kaleidoscope_world_liquor:jack_daniel"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_jerk",
+    "kind": "drink",
+    "color": 7785647,
+    "sourceItem": "kaleidoscope_world_liquor:jerk"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_johnnie_walker",
+    "kind": "drink",
+    "color": 10210422,
+    "sourceItem": "kaleidoscope_world_liquor:johnnie_walker"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_kwas_chlebowy",
+    "kind": "drink",
+    "color": 8572022,
+    "sourceItem": "kaleidoscope_world_liquor:kwas_chlebowy"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_lafite_1982",
+    "kind": "drink",
+    "color": 7785633,
+    "sourceItem": "kaleidoscope_world_liquor:lafite_1982"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_long_island_iced_tea",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "kaleidoscope_world_liquor:long_island_iced_tea"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_maotai",
+    "kind": "drink",
+    "color": 13414518,
+    "sourceItem": "kaleidoscope_world_liquor:maotai"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_pina_colada",
+    "kind": "drink",
+    "color": 13028470,
+    "sourceItem": "kaleidoscope_world_liquor:pina_colada"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_pine_colada",
+    "kind": "drink",
+    "color": 13399694,
+    "sourceItem": "kaleidoscope_world_liquor:pine_colada"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_shrimp_cocktail",
+    "kind": "drink",
+    "color": 7785595,
+    "sourceItem": "kaleidoscope_world_liquor:shrimp_cocktail"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_skyy_vodka",
+    "kind": "drink",
+    "color": 8637558,
+    "sourceItem": "kaleidoscope_world_liquor:skyy_vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_smirnoff_red_vodka",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "kaleidoscope_world_liquor:smirnoff_red_vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_sour_plum",
+    "kind": "drink",
+    "color": 7829196,
+    "sourceItem": "kaleidoscope_world_liquor:sour_plum"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_spiryt_vodka",
+    "kind": "drink",
+    "color": 12635254,
+    "sourceItem": "kaleidoscope_world_liquor:spiryt_vodka"
+  },
+  {
+    "id": "drink_kaleidoscope_world_liquor_strongbow",
+    "kind": "drink",
+    "color": 12438646,
+    "sourceItem": "kaleidoscope_world_liquor:strongbow"
+  },
+  {
+    "id": "drink_legendary_delicacies_ancient_drink",
+    "kind": "drink",
+    "color": 13399749,
+    "sourceItem": "legendary_delicacies:ancient_drink"
+  },
+  {
+    "id": "drink_legendary_delicacies_ancient_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:ancient_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_annihilation_drink",
+    "kind": "drink",
+    "color": 12678860,
+    "sourceItem": "legendary_delicacies:annihilation_drink"
+  },
+  {
+    "id": "drink_legendary_delicacies_annihilation_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:annihilation_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_blood_milkshake",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "legendary_delicacies:blood_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_bloody_mark",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "legendary_delicacies:bloody_mark"
+  },
+  {
+    "id": "drink_legendary_delicacies_cloud_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:cloud_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_cumulonimbus_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:cumulonimbus_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_glacial_meltwater",
+    "kind": "drink",
+    "color": 12242038,
+    "sourceItem": "legendary_delicacies:glacial_meltwater"
+  },
+  {
+    "id": "drink_legendary_delicacies_haunted_drink",
+    "kind": "drink",
+    "color": 11957964,
+    "sourceItem": "legendary_delicacies:haunted_drink"
+  },
+  {
+    "id": "drink_legendary_delicacies_haunted_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:haunted_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_life_fruit_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:life_fruit_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_oasis_in_the_dust",
+    "kind": "drink",
+    "color": 7785591,
+    "sourceItem": "legendary_delicacies:oasis_in_the_dust"
+  },
+  {
+    "id": "drink_legendary_delicacies_possessed_blood_bottle",
+    "kind": "drink",
+    "color": 11873864,
+    "sourceItem": "legendary_delicacies:possessed_blood_bottle"
+  },
+  {
+    "id": "drink_legendary_delicacies_primal_ice_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:primal_ice_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_sandstorm_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "legendary_delicacies:sandstorm_milkshake"
+  },
+  {
+    "id": "drink_legendary_delicacies_sprout_drink",
+    "kind": "drink",
+    "color": 12176502,
+    "sourceItem": "legendary_delicacies:sprout_drink"
+  },
+  {
+    "id": "drink_smc_ice_tea",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "smc:ice_tea"
+  },
+  {
+    "id": "drink_twilightdelight_antler_wine",
+    "kind": "drink",
+    "color": 13290614,
+    "sourceItem": "twilightdelight:antler_wine"
+  },
+  {
+    "id": "drink_twilightdelight_aurora_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "twilightdelight:aurora_milkshake"
+  },
+  {
+    "id": "drink_twilightdelight_chaos_ink_drink",
+    "kind": "drink",
+    "color": 7785660,
+    "sourceItem": "twilightdelight:chaos_ink_drink"
+  },
+  {
+    "id": "drink_twilightdelight_glacier_ice_tea",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "twilightdelight:glacier_ice_tea"
+  },
+  {
+    "id": "drink_twilightdelight_glacier_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "twilightdelight:glacier_milkshake"
+  },
+  {
+    "id": "drink_twilightdelight_jack_phantom",
+    "kind": "drink",
+    "color": 7894732,
+    "sourceItem": "twilightdelight:jack_phantom"
+  },
+  {
+    "id": "drink_twilightdelight_phytochemical_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "twilightdelight:phytochemical_juice"
+  },
+  {
+    "id": "drink_twilightdelight_phytochemical_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "twilightdelight:phytochemical_milkshake"
+  },
+  {
+    "id": "drink_twilightdelight_tear_drink",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "twilightdelight:tear_drink"
+  },
+  {
+    "id": "drink_twilightdelight_thorn_rose_tea",
+    "kind": "drink",
+    "color": 8233036,
+    "sourceItem": "twilightdelight:thorn_rose_tea"
+  },
+  {
+    "id": "drink_twilightdelight_torchberry_juice",
+    "kind": "drink",
+    "color": 7388107,
+    "sourceItem": "twilightdelight:torchberry_juice"
+  },
+  {
+    "id": "drink_twilightdelight_torchberry_milkshake",
+    "kind": "drink",
+    "color": 15194814,
+    "sourceItem": "twilightdelight:torchberry_milkshake"
+  },
+  {
+    "id": "drink_twilightdelight_twilight_spring",
+    "kind": "drink",
+    "color": 12285644,
+    "sourceItem": "twilightdelight:twilight_spring"
+  },
+  {
+    "id": "molten_actinium",
+    "kind": "metal",
+    "color": 12504182,
+    "sourceItem": "chemlib:actinium_ingot"
+  },
+  {
+    "id": "molten_aeternium",
+    "kind": "metal",
+    "color": 13399733,
+    "sourceItem": "betterend:betterend/basic/aeternium_ingot"
+  },
+  {
+    "id": "molten_aethersent",
+    "kind": "metal",
+    "color": 7764428,
+    "sourceItem": "eternal_starlight:aethersent_ingot"
+  },
+  {
+    "id": "molten_alloy",
+    "kind": "metal",
+    "color": 7767756,
+    "sourceItem": "mio_icif:resource/item_alloy_ingot"
+  },
+  {
+    "id": "molten_aluminum_alloy",
+    "kind": "metal",
+    "color": 11652214,
+    "sourceItem": "neoecoae:aluminum_alloy_ingot"
+  },
+  {
+    "id": "molten_amaramber",
+    "kind": "metal",
+    "color": 7771084,
+    "sourceItem": "eternal_starlight:amaramber_ingot"
+  },
+  {
+    "id": "molten_ancient_metal",
+    "kind": "metal",
+    "color": 9074380,
+    "sourceItem": "cataclysm:ancient_metal_ingot"
+  },
+  {
+    "id": "molten_aquarine_copper",
+    "kind": "metal",
+    "color": 7785612,
+    "sourceItem": "nautec:aquarine_copper_ingot"
+  },
+  {
+    "id": "molten_aquarine_steel",
+    "kind": "metal",
+    "color": 11717750,
+    "sourceItem": "nautec:aquarine_steel_ingot"
+  },
+  {
+    "id": "molten_aquatic",
+    "kind": "metal",
+    "color": 7777996,
+    "sourceItem": "divinerpg:aquatic_ingot"
+  },
+  {
+    "id": "molten_arcane",
+    "kind": "metal",
+    "color": 7785669,
+    "sourceItem": "irons_spellbooks:arcane_ingot"
+  },
+  {
+    "id": "molten_arcane_gold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "eidolon_repraised:arcane_gold_ingot"
+  },
+  {
+    "id": "molten_arlemite",
+    "kind": "metal",
+    "color": 13399746,
+    "sourceItem": "divinerpg:arlemite_ingot"
+  },
+  {
+    "id": "molten_atlantic_gold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "nautec:atlantic_gold_ingot"
+  },
+  {
+    "id": "molten_aurorianite",
+    "kind": "metal",
+    "color": 13399744,
+    "sourceItem": "theaurorian:aurorianite_ingot"
+  },
+  {
+    "id": "molten_baronyte",
+    "kind": "metal",
+    "color": 8178806,
+    "sourceItem": "aoa3:baronyte_ingot"
+  },
+  {
+    "id": "molten_bismuth",
+    "kind": "metal",
+    "color": 7894732,
+    "sourceItem": "chemlib:bismuth_ingot"
+  },
+  {
+    "id": "molten_black_iron",
+    "kind": "metal",
+    "color": 13399755,
+    "sourceItem": "extendedcrafting:black_iron_ingot"
+  },
+  {
+    "id": "molten_black_steel",
+    "kind": "metal",
+    "color": 12875468,
+    "sourceItem": "cataclysm:black_steel_ingot"
+  },
+  {
+    "id": "molten_black_tungsten_alloy",
+    "kind": "metal",
+    "color": 13399670,
+    "sourceItem": "neoecoae:black_tungsten_alloy_ingot"
+  },
+  {
+    "id": "molten_blackmetal",
+    "kind": "metal",
+    "color": 7785665,
+    "sourceItem": "pasterdream:blackmetal_ingot"
+  },
+  {
+    "id": "molten_blazegold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "justdirethings:blazegold_ingot"
+  },
+  {
+    "id": "molten_blazium",
+    "kind": "metal",
+    "color": 12744396,
+    "sourceItem": "aoa3:blazium_ingot"
+  },
+  {
+    "id": "molten_cadmium",
+    "kind": "metal",
+    "color": 7785599,
+    "sourceItem": "chemlib:cadmium_ingot"
+  },
+  {
+    "id": "molten_calcium",
+    "kind": "metal",
+    "color": 7785673,
+    "sourceItem": "chemlib:calcium_ingot"
+  },
+  {
+    "id": "molten_cast_iron",
+    "kind": "metal",
+    "color": 12700790,
+    "sourceItem": "nautec:cast_iron_ingot"
+  },
+  {
+    "id": "molten_cerium",
+    "kind": "metal",
+    "color": 10122956,
+    "sourceItem": "chemlib:cerium_ingot"
+  },
+  {
+    "id": "molten_cesium",
+    "kind": "metal",
+    "color": 7785651,
+    "sourceItem": "chemlib:cesium_ingot"
+  },
+  {
+    "id": "molten_charged_ender",
+    "kind": "metal",
+    "color": 7388107,
+    "sourceItem": "ae2omnicells:charged_ender_ingot"
+  },
+  {
+    "id": "molten_charged_neutronium",
+    "kind": "metal",
+    "color": 7781836,
+    "sourceItem": "anvilcraft:charged_neutronium_ingot"
+  },
+  {
+    "id": "molten_cincinnasite",
+    "kind": "metal",
+    "color": 11586678,
+    "sourceItem": "betternether:betternether/basic/cincinnasite_ingot"
+  },
+  {
+    "id": "molten_cobalt",
+    "kind": "metal",
+    "color": 12373110,
+    "sourceItem": "chemlib:cobalt_ingot"
+  },
+  {
+    "id": "molten_cobalt_oxide",
+    "kind": "metal",
+    "color": 9358454,
+    "sourceItem": "nuclearcraftneohaul:cobalt_oxide_ingot"
+  },
+  {
+    "id": "molten_compressed_iron",
+    "kind": "metal",
+    "color": 7785607,
+    "sourceItem": "pneumaticcraft:ingot_iron_compressed"
+  },
+  {
+    "id": "molten_corronium",
+    "kind": "metal",
+    "color": 10144886,
+    "sourceItem": "stellaris:corronium_ingot"
+  },
+  {
+    "id": "molten_crystal_matrix",
+    "kind": "metal",
+    "color": 7774412,
+    "sourceItem": "avaritia:crystal_matrix_ingot"
+  },
+  {
+    "id": "molten_crystalline",
+    "kind": "metal",
+    "color": 13399750,
+    "sourceItem": "theaurorian:crystalline_ingot"
+  },
+  {
+    "id": "molten_crystaltine",
+    "kind": "metal",
+    "color": 13399692,
+    "sourceItem": "extendedcrafting:crystaltine_ingot"
+  },
+  {
+    "id": "molten_cursed",
+    "kind": "metal",
+    "color": 8703094,
+    "sourceItem": "goety:cursed_ingot"
+  },
+  {
+    "id": "molten_cursed_gold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "anvilcraft:cursed_gold_ingot"
+  },
+  {
+    "id": "molten_cursium",
+    "kind": "metal",
+    "color": 7778508,
+    "sourceItem": "cataclysm:cursium_ingot"
+  },
+  {
+    "id": "molten_dark",
+    "kind": "metal",
+    "color": 7424562,
+    "sourceItem": "goety:dark_ingot"
+  },
+  {
+    "id": "molten_deepsilver",
+    "kind": "metal",
+    "color": 7776204,
+    "sourceItem": "eternal_starlight:deepsilver_ingot"
+  },
+  {
+    "id": "molten_demonite_trim",
+    "kind": "metal",
+    "color": 13419126,
+    "sourceItem": "neovitae:demonite_trim_ingot"
+  },
+  {
+    "id": "molten_desh",
+    "kind": "metal",
+    "color": 8637558,
+    "sourceItem": "stellaris:desh_ingot"
+  },
+  {
+    "id": "molten_dwarven_mithril",
+    "kind": "metal",
+    "color": 7785635,
+    "sourceItem": "embers:mithril_ingot"
+  },
+  {
+    "id": "molten_dyedream",
+    "kind": "metal",
+    "color": 8965238,
+    "sourceItem": "pasterdream:dyedream_ingot"
+  },
+  {
+    "id": "molten_eclipsealloy",
+    "kind": "metal",
+    "color": 12547788,
+    "sourceItem": "justdirethings:eclipsealloy_ingot"
+  },
+  {
+    "id": "molten_elecanium",
+    "kind": "metal",
+    "color": 7783628,
+    "sourceItem": "aoa3:elecanium_ingot"
+  },
+  {
+    "id": "molten_ember_metal",
+    "kind": "metal",
+    "color": 7784396,
+    "sourceItem": "anvilcraft:ember_metal_ingot"
+  },
+  {
+    "id": "molten_emberstone",
+    "kind": "metal",
+    "color": 7765196,
+    "sourceItem": "aoa3:emberstone_ingot"
+  },
+  {
+    "id": "molten_enchanted_gold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "anvilcraft:enchanted_gold_ingot"
+  },
+  {
+    "id": "molten_ender_ingot",
+    "kind": "metal",
+    "color": 8965238,
+    "sourceItem": "extendedcrafting:ender_ingot"
+  },
+  {
+    "id": "molten_enderite",
+    "kind": "metal",
+    "color": 7778252,
+    "sourceItem": "cataclysm:enderite_ingot"
+  },
+  {
+    "id": "molten_enderitium",
+    "kind": "metal",
+    "color": 8178806,
+    "sourceItem": "legendary_monsters:enderitium_ingot"
+  },
+  {
+    "id": "molten_energized_superconductive",
+    "kind": "metal",
+    "color": 11040460,
+    "sourceItem": "neoecoae:energized_superconductive_ingot"
+  },
+  {
+    "id": "molten_enhanced_ender_ingot",
+    "kind": "metal",
+    "color": 7785614,
+    "sourceItem": "extendedcrafting:enhanced_ender_ingot"
+  },
+  {
+    "id": "molten_enhanced_redstone_ingot",
+    "kind": "metal",
+    "color": 11873864,
+    "sourceItem": "extendedcrafting:enhanced_redstone_ingot"
+  },
+  {
+    "id": "molten_erbium",
+    "kind": "metal",
+    "color": 7768012,
+    "sourceItem": "chemlib:erbium_ingot"
+  },
+  {
+    "id": "molten_europium",
+    "kind": "metal",
+    "color": 13406838,
+    "sourceItem": "chemlib:europium_ingot"
+  },
+  {
+    "id": "molten_extreme",
+    "kind": "metal",
+    "color": 13412214,
+    "sourceItem": "nuclearcraftneohaul:extreme_alloy"
+  },
+  {
+    "id": "molten_ferricore",
+    "kind": "metal",
+    "color": 10254028,
+    "sourceItem": "justdirethings:ferricore_ingot"
+  },
+  {
+    "id": "molten_fiery",
+    "kind": "metal",
+    "color": 13418614,
+    "sourceItem": "twilightforest:fiery_ingot"
+  },
+  {
+    "id": "molten_francium",
+    "kind": "metal",
+    "color": 13419638,
+    "sourceItem": "chemlib:francium_ingot"
+  },
+  {
+    "id": "molten_frost_metal",
+    "kind": "metal",
+    "color": 7388107,
+    "sourceItem": "anvilcraft:frost_metal_ingot"
+  },
+  {
+    "id": "molten_gallium",
+    "kind": "metal",
+    "color": 7771340,
+    "sourceItem": "chemlib:gallium_ingot"
+  },
+  {
+    "id": "molten_ghastly",
+    "kind": "metal",
+    "color": 10122956,
+    "sourceItem": "aoa3:ghastly_ingot"
+  },
+  {
+    "id": "molten_ghoulish",
+    "kind": "metal",
+    "color": 12110966,
+    "sourceItem": "aoa3:ghoulish_ingot"
+  },
+  {
+    "id": "molten_golem_steel",
+    "kind": "metal",
+    "color": 13399749,
+    "sourceItem": "eternal_starlight:golem_steel_ingot"
+  },
+  {
+    "id": "molten_graphite",
+    "kind": "metal",
+    "color": 10581708,
+    "sourceItem": "nuclearcraftneohaul:graphite_ingot"
+  },
+  {
+    "id": "molten_hafnium",
+    "kind": "metal",
+    "color": 8834166,
+    "sourceItem": "chemlib:hafnium_ingot"
+  },
+  {
+    "id": "molten_heavy_metal",
+    "kind": "metal",
+    "color": 13410422,
+    "sourceItem": "stellaris:heavy_metal_ingot"
+  },
+  {
+    "id": "molten_hellforged",
+    "kind": "metal",
+    "color": 7765964,
+    "sourceItem": "neovitae:ingot_hellforged"
+  },
+  {
+    "id": "molten_hellstone",
+    "kind": "metal",
+    "color": 8309878,
+    "sourceItem": "divinerpg:hellstone_ingot"
+  },
+  {
+    "id": "molten_hop_graphite",
+    "kind": "metal",
+    "color": 10603638,
+    "sourceItem": "immersiveengineering:ingot_hop_graphite"
+  },
+  {
+    "id": "molten_hsla_steel",
+    "kind": "metal",
+    "color": 7785653,
+    "sourceItem": "nuclearcraftneohaul:hsla_steel_alloy"
+  },
+  {
+    "id": "molten_ignitium",
+    "kind": "metal",
+    "color": 7773388,
+    "sourceItem": "cataclysm:ignitium_ingot"
+  },
+  {
+    "id": "molten_indium",
+    "kind": "metal",
+    "color": 12373110,
+    "sourceItem": "chemlib:indium_ingot"
+  },
+  {
+    "id": "molten_infinity",
+    "kind": "metal",
+    "color": 7782348,
+    "sourceItem": "avaritia:infinity_ingot"
+  },
+  {
+    "id": "molten_infused_entro",
+    "kind": "metal",
+    "color": 13399725,
+    "sourceItem": "extendedae:entro_ingot"
+  },
+  {
+    "id": "molten_iridium_oxide",
+    "kind": "metal",
+    "color": 9795276,
+    "sourceItem": "nuclearcraftneohaul:iridium_oxide_ingot"
+  },
+  {
+    "id": "molten_ironwood",
+    "kind": "metal",
+    "color": 10603638,
+    "sourceItem": "twilightforest:ironwood_ingot"
+  },
+  {
+    "id": "molten_irradiant_uranium",
+    "kind": "metal",
+    "color": 13399685,
+    "sourceItem": "mio_icif:resource/item_irradiant_uranium_ingot"
+  },
+  {
+    "id": "molten_knightmetal",
+    "kind": "metal",
+    "color": 7785652,
+    "sourceItem": "twilightforest:knightmetal_ingot"
+  },
+  {
+    "id": "molten_lanthanum",
+    "kind": "metal",
+    "color": 7783116,
+    "sourceItem": "chemlib:lanthanum_ingot"
+  },
+  {
+    "id": "molten_limonite",
+    "kind": "metal",
+    "color": 13416822,
+    "sourceItem": "aoa3:limonite_ingot"
+  },
+  {
+    "id": "molten_lithium_manganese_dioxide",
+    "kind": "metal",
+    "color": 13399731,
+    "sourceItem": "nuclearcraftneohaul:lithium_manganese_dioxide_alloy"
+  },
+  {
+    "id": "molten_lunar",
+    "kind": "metal",
+    "color": 7785604,
+    "sourceItem": "aoa3:lunar_ingot"
+  },
+  {
+    "id": "molten_lutetium",
+    "kind": "metal",
+    "color": 8615628,
+    "sourceItem": "chemlib:lutetium_ingot"
+  },
+  {
+    "id": "molten_lyon",
+    "kind": "metal",
+    "color": 9795276,
+    "sourceItem": "aoa3:lyon_ingot"
+  },
+  {
+    "id": "molten_magnesium_diboride",
+    "kind": "metal",
+    "color": 13399694,
+    "sourceItem": "nuclearcraftneohaul:magnesium_diboride_alloy"
+  },
+  {
+    "id": "molten_magnet",
+    "kind": "metal",
+    "color": 8943308,
+    "sourceItem": "anvilcraft:magnet_ingot"
+  },
+  {
+    "id": "molten_manganese_oxide",
+    "kind": "metal",
+    "color": 13416054,
+    "sourceItem": "nuclearcraftneohaul:manganese_oxide_ingot"
+  },
+  {
+    "id": "molten_modularium",
+    "kind": "metal",
+    "color": 7768012,
+    "sourceItem": "mmcr:modularium"
+  },
+  {
+    "id": "molten_molten_metal",
+    "kind": "metal",
+    "color": 7785591,
+    "sourceItem": "legendary_monsters:molten_metal_ingot"
+  },
+  {
+    "id": "molten_moltengold",
+    "kind": "metal",
+    "color": 14065986,
+    "sourceItem": "pasterdream:moltengold_ingot"
+  },
+  {
+    "id": "molten_mystite",
+    "kind": "metal",
+    "color": 13401718,
+    "sourceItem": "aoa3:mystite_ingot"
+  },
+  {
+    "id": "molten_neodymium",
+    "kind": "metal",
+    "color": 7771596,
+    "sourceItem": "chemlib:neodymium_ingot"
+  },
+  {
+    "id": "molten_neptunium",
+    "kind": "metal",
+    "color": 13416566,
+    "sourceItem": "stellaris:neptunium_ingot"
+  },
+  {
+    "id": "molten_neutronium",
+    "kind": "metal",
+    "color": 11433676,
+    "sourceItem": "anvilcraft:neutronium_ingot"
+  },
+  {
+    "id": "molten_niobium",
+    "kind": "metal",
+    "color": 7782604,
+    "sourceItem": "chemlib:niobium_ingot"
+  },
+  {
+    "id": "molten_niobium_titanium",
+    "kind": "metal",
+    "color": 12962934,
+    "sourceItem": "mio_icif:resource/item_niobium_titanium_ingot"
+  },
+  {
+    "id": "molten_oxdrite",
+    "kind": "metal",
+    "color": 7770060,
+    "sourceItem": "divinerpg:oxdrite_ingot"
+  },
+  {
+    "id": "molten_oxidized_golem_steel",
+    "kind": "metal",
+    "color": 7774156,
+    "sourceItem": "eternal_starlight:oxidized_golem_steel_ingot"
+  },
+  {
+    "id": "molten_pale_steel",
+    "kind": "metal",
+    "color": 13399739,
+    "sourceItem": "goety:pale_steel_ingot"
+  },
+  {
+    "id": "molten_pewter",
+    "kind": "metal",
+    "color": 13401974,
+    "sourceItem": "eidolon_repraised:pewter_ingot"
+  },
+  {
+    "id": "molten_plutonium",
+    "kind": "metal",
+    "color": 11848822,
+    "sourceItem": "anvilcraft:plutonium_ingot"
+  },
+  {
+    "id": "molten_polonium",
+    "kind": "metal",
+    "color": 13419382,
+    "sourceItem": "chemlib:polonium_ingot"
+  },
+  {
+    "id": "molten_praseodymium",
+    "kind": "metal",
+    "color": 10669174,
+    "sourceItem": "chemlib:praseodymium_ingot"
+  },
+  {
+    "id": "molten_prometheum",
+    "kind": "metal",
+    "color": 13420150,
+    "sourceItem": "oritech:prometheum_ingot"
+  },
+  {
+    "id": "molten_protactinium",
+    "kind": "metal",
+    "color": 7766476,
+    "sourceItem": "chemlib:protactinium_ingot"
+  },
+  {
+    "id": "molten_pyrium",
+    "kind": "metal",
+    "color": 7785590,
+    "sourceItem": "irons_spellbooks:pyrium_ingot"
+  },
+  {
+    "id": "molten_radium",
+    "kind": "metal",
+    "color": 7783884,
+    "sourceItem": "chemlib:radium_ingot"
+  },
+  {
+    "id": "molten_realmite",
+    "kind": "metal",
+    "color": 8222412,
+    "sourceItem": "divinerpg:realmite_ingot"
+  },
+  {
+    "id": "molten_redstone_ingot",
+    "kind": "metal",
+    "color": 11873864,
+    "sourceItem": "extendedcrafting:redstone_ingot"
+  },
+  {
+    "id": "molten_rhenium",
+    "kind": "metal",
+    "color": 13399678,
+    "sourceItem": "chemlib:rhenium_ingot"
+  },
+  {
+    "id": "molten_rhodium",
+    "kind": "metal",
+    "color": 7778508,
+    "sourceItem": "chemlib:rhodium_ingot"
+  },
+  {
+    "id": "molten_royal_steel",
+    "kind": "metal",
+    "color": 7780556,
+    "sourceItem": "anvilcraft:royal_steel_ingot"
+  },
+  {
+    "id": "molten_rubidium",
+    "kind": "metal",
+    "color": 13414006,
+    "sourceItem": "chemlib:rubidium_ingot"
+  },
+  {
+    "id": "molten_rupee",
+    "kind": "metal",
+    "color": 7785590,
+    "sourceItem": "divinerpg:rupee_ingot"
+  },
+  {
+    "id": "molten_ruthenium",
+    "kind": "metal",
+    "color": 13399674,
+    "sourceItem": "chemlib:ruthenium_ingot"
+  },
+  {
+    "id": "molten_ruthenium_oxide",
+    "kind": "metal",
+    "color": 7776972,
+    "sourceItem": "nuclearcraftneohaul:ruthenium_oxide_ingot"
+  },
+  {
+    "id": "molten_samarium",
+    "kind": "metal",
+    "color": 7784140,
+    "sourceItem": "chemlib:samarium_ingot"
+  },
+  {
+    "id": "molten_scandium",
+    "kind": "metal",
+    "color": 13420150,
+    "sourceItem": "chemlib:scandium_ingot"
+  },
+  {
+    "id": "molten_shadoline",
+    "kind": "metal",
+    "color": 13403766,
+    "sourceItem": "enderscape:shadoline_ingot"
+  },
+  {
+    "id": "molten_shibuichi",
+    "kind": "metal",
+    "color": 12678860,
+    "sourceItem": "nuclearcraftneohaul:shibuichi_alloy"
+  },
+  {
+    "id": "molten_shyrestone",
+    "kind": "metal",
+    "color": 13399715,
+    "sourceItem": "aoa3:shyrestone_ingot"
+  },
+  {
+    "id": "molten_sic_sic_cmc",
+    "kind": "metal",
+    "color": 7780044,
+    "sourceItem": "nuclearcraftneohaul:sic_sic_cmc_alloy"
+  },
+  {
+    "id": "molten_silicon_carbide",
+    "kind": "metal",
+    "color": 13401462,
+    "sourceItem": "nuclearcraftneohaul:silicon_carbide_alloy"
+  },
+  {
+    "id": "molten_skeletal",
+    "kind": "metal",
+    "color": 9926348,
+    "sourceItem": "aoa3:skeletal_ingot"
+  },
+  {
+    "id": "molten_sky_bronze",
+    "kind": "metal",
+    "color": 13356150,
+    "sourceItem": "megacells:sky_bronze_ingot"
+  },
+  {
+    "id": "molten_sky_osmium",
+    "kind": "metal",
+    "color": 8091340,
+    "sourceItem": "megacells:sky_osmium_ingot"
+  },
+  {
+    "id": "molten_sky_steel",
+    "kind": "metal",
+    "color": 7785673,
+    "sourceItem": "megacells:sky_steel_ingot"
+  },
+  {
+    "id": "molten_stable_neutronium",
+    "kind": "metal",
+    "color": 9030774,
+    "sourceItem": "anvilcraft:stable_neutronium_ingot"
+  },
+  {
+    "id": "molten_starmetal",
+    "kind": "metal",
+    "color": 13399685,
+    "sourceItem": "astralsorcery:starmetal_ingot"
+  },
+  {
+    "id": "molten_steeleaf",
+    "kind": "metal",
+    "color": 13421174,
+    "sourceItem": "twilightforest:steeleaf_ingot"
+  },
+  {
+    "id": "molten_stratus",
+    "kind": "metal",
+    "color": 13399748,
+    "sourceItem": "deep_aether:stratus_ingot"
+  },
+  {
+    "id": "molten_strontium",
+    "kind": "metal",
+    "color": 7770572,
+    "sourceItem": "chemlib:strontium_ingot"
+  },
+  {
+    "id": "molten_super_iridium",
+    "kind": "metal",
+    "color": 10996854,
+    "sourceItem": "mio_icif:resource/item_super_iridium_alloy"
+  },
+  {
+    "id": "molten_tantalum",
+    "kind": "metal",
+    "color": 13290614,
+    "sourceItem": "chemlib:tantalum_ingot"
+  },
+  {
+    "id": "molten_terbium",
+    "kind": "metal",
+    "color": 13407862,
+    "sourceItem": "chemlib:terbium_ingot"
+  },
+  {
+    "id": "molten_terminite",
+    "kind": "metal",
+    "color": 7785648,
+    "sourceItem": "betterend:betterend/basic/terminite_ingot"
+  },
+  {
+    "id": "molten_thallasium",
+    "kind": "metal",
+    "color": 7785665,
+    "sourceItem": "betterend:betterend/basic/thallasium_ingot"
+  },
+  {
+    "id": "molten_thallium",
+    "kind": "metal",
+    "color": 13410678,
+    "sourceItem": "chemlib:thallium_ingot"
+  },
+  {
+    "id": "molten_tharsite",
+    "kind": "metal",
+    "color": 9030774,
+    "sourceItem": "stellaris:tharsite_ingot"
+  },
+  {
+    "id": "molten_thaumium",
+    "kind": "metal",
+    "color": 9227382,
+    "sourceItem": "thaumaturge:ingot_thaumium"
+  },
+  {
+    "id": "molten_the_ultimate",
+    "kind": "metal",
+    "color": 7785675,
+    "sourceItem": "extendedcrafting:the_ultimate_ingot"
+  },
+  {
+    "id": "molten_thermal_springstone",
+    "kind": "metal",
+    "color": 7780556,
+    "sourceItem": "eternal_starlight:thermal_springstone_ingot"
+  },
+  {
+    "id": "molten_thermoconducting",
+    "kind": "metal",
+    "color": 7765452,
+    "sourceItem": "nuclearcraftneohaul:thermoconducting_alloy"
+  },
+  {
+    "id": "molten_thulium",
+    "kind": "metal",
+    "color": 13405814,
+    "sourceItem": "chemlib:thulium_ingot"
+  },
+  {
+    "id": "molten_tin_oxide",
+    "kind": "metal",
+    "color": 13399680,
+    "sourceItem": "nuclearcraftneohaul:tin_oxide_ingot"
+  },
+  {
+    "id": "molten_tin_silver",
+    "kind": "metal",
+    "color": 9751670,
+    "sourceItem": "nuclearcraftneohaul:tin_silver_alloy"
+  },
+  {
+    "id": "molten_titanium",
+    "kind": "metal",
+    "color": 7777996,
+    "sourceItem": "anvilcraft:titanium_ingot"
+  },
+  {
+    "id": "molten_torridite",
+    "kind": "metal",
+    "color": 12373110,
+    "sourceItem": "divinerpg:torridite_ingot"
+  },
+  {
+    "id": "molten_transcendium",
+    "kind": "metal",
+    "color": 7770828,
+    "sourceItem": "anvilcraft:transcendium_ingot"
+  },
+  {
+    "id": "molten_tungsten",
+    "kind": "metal",
+    "color": 9205452,
+    "sourceItem": "anvilcraft:tungsten_ingot"
+  },
+  {
+    "id": "molten_umbra",
+    "kind": "metal",
+    "color": 9926348,
+    "sourceItem": "theaurorian:umbra_ingot"
+  },
+  {
+    "id": "molten_unrealium",
+    "kind": "metal",
+    "color": 13399673,
+    "sourceItem": "eternal_starlight:unrealium_ingot"
+  },
+  {
+    "id": "molten_vanadium",
+    "kind": "metal",
+    "color": 8091340,
+    "sourceItem": "chemlib:vanadium_ingot"
+  },
+  {
+    "id": "molten_varsium",
+    "kind": "metal",
+    "color": 13416566,
+    "sourceItem": "aoa3:varsium_ingot"
+  },
+  {
+    "id": "molten_void_metal",
+    "kind": "metal",
+    "color": 13410678,
+    "sourceItem": "thaumaturge:ingot_void"
+  },
+  {
+    "id": "molten_wind_iron",
+    "kind": "metal",
+    "color": 10669174,
+    "sourceItem": "pasterdream:wind_iron_ingot"
+  },
+  {
+    "id": "molten_witherite",
+    "kind": "metal",
+    "color": 12962934,
+    "sourceItem": "cataclysm:witherite_ingot"
+  },
+  {
+    "id": "molten_wrought_iron",
+    "kind": "metal",
+    "color": 7782092,
+    "sourceItem": "twilightforest:wrought_iron_bar"
+  },
+  {
+    "id": "molten_ytterbium",
+    "kind": "metal",
+    "color": 13399742,
+    "sourceItem": "chemlib:ytterbium_ingot"
+  },
+  {
+    "id": "molten_yttrium",
+    "kind": "metal",
+    "color": 7764684,
+    "sourceItem": "chemlib:yttrium_ingot"
+  },
+  {
+    "id": "molten_zircaloy",
+    "kind": "metal",
+    "color": 7783884,
+    "sourceItem": "nuclearcraftneohaul:zircaloy_alloy"
+  },
+  {
+    "id": "molten_zirconia",
+    "kind": "metal",
+    "color": 7764940,
+    "sourceItem": "nuclearcraftneohaul:zirconia_ingot"
+  },
+  {
+    "id": "molten_zirconium_molybdenum",
+    "kind": "metal",
+    "color": 13421174,
+    "sourceItem": "nuclearcraftneohaul:zirconium_molybdenum_alloy"
+  },
+  {
+    "id": "molten_zunda",
+    "kind": "metal",
+    "color": 10865782,
+    "sourceItem": "tofucraft:zunda_ingot"
+  }
+]

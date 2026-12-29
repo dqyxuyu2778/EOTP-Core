@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.packaged.machines.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ShakerAEInputMixin",
+    "ShakerPackagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

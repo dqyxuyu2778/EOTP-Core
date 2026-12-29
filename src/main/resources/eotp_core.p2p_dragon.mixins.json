@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.p2p.mixin.dragon",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DragonHitMixin",
+    "DragonTargetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

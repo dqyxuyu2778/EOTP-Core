@@ -1,0 +1,868 @@
+{
+  "items": [
+    "basalt_ingot",
+    "basalt_dust",
+    "basalt_nugget",
+    "tiberium_ingot",
+    "tiberium_dust",
+    "tiberium_nugget",
+    "raw_tiberium",
+    "aurorium_ingot",
+    "aurorium_dust",
+    "aurorium_nugget",
+    "raw_aurorium",
+    "prometheum_ingot",
+    "prometheum_dust",
+    "prometheum_nugget",
+    "raw_prometheum",
+    "duranite_ingot",
+    "duranite_dust",
+    "duranite_nugget",
+    "raw_duranite",
+    "valyrium_ingot",
+    "valyrium_dust",
+    "valyrium_nugget",
+    "raw_valyrium",
+    "vibranium_ingot",
+    "vibranium_dust",
+    "vibranium_nugget",
+    "raw_vibranium",
+    "karmesine_ingot",
+    "karmesine_dust",
+    "karmesine_nugget",
+    "raw_karmesine",
+    "jauxum_ingot",
+    "jauxum_dust",
+    "jauxum_nugget",
+    "raw_jauxum",
+    "ovium_ingot",
+    "ovium_dust",
+    "ovium_nugget",
+    "raw_ovium",
+    "terrax_ingot",
+    "terrax_dust",
+    "terrax_nugget",
+    "palladium_ingot",
+    "palladium_dust",
+    "palladium_nugget",
+    "raw_palladium",
+    "uru_ingot",
+    "uru_dust",
+    "uru_nugget",
+    "raw_uru",
+    "osram_ingot",
+    "osram_dust",
+    "osram_nugget",
+    "raw_osram",
+    "abyssum_ingot",
+    "abyssum_dust",
+    "abyssum_nugget",
+    "raw_abyssum",
+    "eezo_ingot",
+    "eezo_dust",
+    "eezo_nugget",
+    "raw_eezo",
+    "triberium_ingot",
+    "triberium_dust",
+    "triberium_nugget",
+    "fractum_ingot",
+    "fractum_dust",
+    "fractum_nugget",
+    "violium_ingot",
+    "violium_dust",
+    "violium_nugget",
+    "proxii_ingot",
+    "proxii_dust",
+    "proxii_nugget",
+    "tritonite_ingot",
+    "tritonite_dust",
+    "tritonite_nugget",
+    "ignitz_ingot",
+    "ignitz_dust",
+    "ignitz_nugget",
+    "imperomite_ingot",
+    "imperomite_dust",
+    "imperomite_nugget",
+    "solarium_ingot",
+    "solarium_dust",
+    "solarium_nugget",
+    "nihilite_ingot",
+    "nihilite_dust",
+    "nihilite_nugget",
+    "dyonite_ingot",
+    "dyonite_dust",
+    "dyonite_nugget",
+    "nucleum_ingot",
+    "nucleum_dust",
+    "nucleum_nugget",
+    "lumix_ingot",
+    "lumix_dust",
+    "lumix_nugget",
+    "seismum_ingot",
+    "seismum_dust",
+    "seismum_nugget",
+    "astrium_ingot",
+    "astrium_dust",
+    "astrium_nugget",
+    "niob_ingot",
+    "niob_dust",
+    "niob_nugget",
+    "yrdeen_ingot",
+    "yrdeen_dust",
+    "yrdeen_nugget",
+    "iox_ingot",
+    "iox_dust",
+    "iox_nugget",
+    "meteorite_ingot",
+    "meteorite_dust",
+    "meteorite_nugget",
+    "obsidiorite_ingot",
+    "obsidiorite_dust",
+    "obsidiorite_nugget",
+    "dilithium_ingot",
+    "dilithium_dust",
+    "dilithium_nugget",
+    "raw_dilithium",
+    "ardite_ingot",
+    "ardite_dust",
+    "ardite_nugget",
+    "raw_ardite",
+    "tiberium_crystal",
+    "dilithium_crystal"
+  ],
+  "blocks": [
+    {
+      "id": "basalt_block",
+      "hardness": 20.0,
+      "resistance": 35.0,
+      "light": 0,
+      "tier": "IRON"
+    },
+    {
+      "id": "tiberium_block",
+      "hardness": 10.0,
+      "resistance": 15.0,
+      "light": 15,
+      "tier": "STONE"
+    },
+    {
+      "id": "tiberium_ore",
+      "hardness": 10,
+      "resistance": 2,
+      "light": 15,
+      "tier": "STONE"
+    },
+    {
+      "id": "raw_tiberium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "aurorium_block",
+      "hardness": 15.0,
+      "resistance": 15.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "aurorium_ore",
+      "hardness": 15.0,
+      "resistance": 12.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_aurorium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "prometheum_block",
+      "hardness": 20.0,
+      "resistance": 15.0,
+      "light": 7,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "prometheum_ore",
+      "hardness": 20.0,
+      "resistance": 12.0,
+      "light": 6,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "raw_prometheum_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "duranite_block",
+      "hardness": 20.0,
+      "resistance": 800.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "duranite_ore",
+      "hardness": 25.0,
+      "resistance": 1000.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "raw_duranite_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "valyrium_block",
+      "hardness": 20.0,
+      "resistance": 1500.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "valyrium_ore",
+      "hardness": 35.0,
+      "resistance": 2000.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "raw_valyrium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "vibranium_block",
+      "hardness": 20.0,
+      "resistance": 3000.0,
+      "light": 0,
+      "tier": "VIBRANIUM"
+    },
+    {
+      "id": "vibranium_ore",
+      "hardness": 40.0,
+      "resistance": 3000.0,
+      "light": 0,
+      "tier": "VIBRANIUM"
+    },
+    {
+      "id": "raw_vibranium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "karmesine_block",
+      "hardness": 10.0,
+      "resistance": 12.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "karmesine_ore",
+      "hardness": 10.0,
+      "resistance": 10.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_karmesine_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "jauxum_block",
+      "hardness": 10.0,
+      "resistance": 12.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "jauxum_ore",
+      "hardness": 10.0,
+      "resistance": 10.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_jauxum_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "ovium_block",
+      "hardness": 10.0,
+      "resistance": 12.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "ovium_ore",
+      "hardness": 10.0,
+      "resistance": 10.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_ovium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "terrax_block",
+      "hardness": 10.0,
+      "resistance": 15.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "palladium_block",
+      "hardness": 25.0,
+      "resistance": 150.0,
+      "light": 7,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "palladium_ore",
+      "hardness": 25.0,
+      "resistance": 150.0,
+      "light": 6,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "raw_palladium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "uru_block",
+      "hardness": 30.0,
+      "resistance": 500.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "uru_ore",
+      "hardness": 35.0,
+      "resistance": 500.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "raw_uru_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "osram_block",
+      "hardness": 15.0,
+      "resistance": 12.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "osram_ore",
+      "hardness": 15.0,
+      "resistance": 35.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_osram_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "abyssum_block",
+      "hardness": 15.0,
+      "resistance": 35.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "abyssum_ore",
+      "hardness": 15.0,
+      "resistance": 35.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_abyssum_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "eezo_block",
+      "hardness": 20.0,
+      "resistance": 1000.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "eezo_ore",
+      "hardness": 50.0,
+      "resistance": 50000.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_eezo_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "triberium_block",
+      "hardness": 15.0,
+      "resistance": 15.0,
+      "light": 15,
+      "tier": "OBSIDIAN"
+    },
+    {
+      "id": "fractum_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "violium_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "proxii_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "tritonite_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "ignitz_block",
+      "hardness": 20.0,
+      "resistance": 20.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "imperomite_block",
+      "hardness": 20.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "solarium_block",
+      "hardness": 25.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "VIBRANIUM"
+    },
+    {
+      "id": "nihilite_block",
+      "hardness": 10.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "dyonite_block",
+      "hardness": 10.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "nucleum_block",
+      "hardness": 10.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "lumix_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "seismum_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "astrium_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "niob_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "yrdeen_block",
+      "hardness": 15.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "VALYRIUM"
+    },
+    {
+      "id": "iox_block",
+      "hardness": 20.0,
+      "resistance": 25.0,
+      "light": 0,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "meteorite_block",
+      "hardness": 40.0,
+      "resistance": 2000.0,
+      "light": 2,
+      "tier": "COBALT"
+    },
+    {
+      "id": "obsidiorite_block",
+      "hardness": 50.0,
+      "resistance": 4000.0,
+      "light": 3,
+      "tier": "DURANITE"
+    },
+    {
+      "id": "dilithium_block",
+      "hardness": 18.0,
+      "resistance": 18.0,
+      "light": 11,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "dilithium_ore",
+      "hardness": 18,
+      "resistance": 18,
+      "light": 11,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "raw_dilithium_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "ardite_block",
+      "hardness": 5,
+      "resistance": 10,
+      "light": 0,
+      "tier": "NONE"
+    },
+    {
+      "id": "ardite_ore",
+      "hardness": 10,
+      "resistance": 10,
+      "light": 0,
+      "tier": "COBALT"
+    },
+    {
+      "id": "raw_ardite_block",
+      "hardness": 5,
+      "resistance": 6,
+      "light": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "id": "meteoritecobble_block",
+      "hardness": 20.0,
+      "resistance": 10.0,
+      "light": 1,
+      "tier": "COBALT"
+    },
+    {
+      "id": "obsidioritecobble_block",
+      "hardness": 25.0,
+      "resistance": 20.0,
+      "light": 0,
+      "tier": "DURANITE"
+    }
+  ],
+  "fluids": [
+    {
+      "id": "basalt",
+      "temperature": 550,
+      "viscosity": 6000,
+      "light": 10
+    },
+    {
+      "id": "tiberium",
+      "temperature": 400,
+      "viscosity": 8000,
+      "light": 10
+    },
+    {
+      "id": "aurorium",
+      "temperature": 750,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "prometheum",
+      "temperature": 850,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "duranite",
+      "temperature": 1400,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "valyrium",
+      "temperature": 1915,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "vibranium",
+      "temperature": 3050,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "karmesine",
+      "temperature": 750,
+      "viscosity": 9000,
+      "light": 10
+    },
+    {
+      "id": "jauxum",
+      "temperature": 750,
+      "viscosity": 9000,
+      "light": 10
+    },
+    {
+      "id": "ovium",
+      "temperature": 750,
+      "viscosity": 9000,
+      "light": 10
+    },
+    {
+      "id": "terrax",
+      "temperature": 850,
+      "viscosity": 9000,
+      "light": 10
+    },
+    {
+      "id": "palladium",
+      "temperature": 690,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "uru",
+      "temperature": 1200,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "osram",
+      "temperature": 800,
+      "viscosity": 4000,
+      "light": 10
+    },
+    {
+      "id": "abyssum",
+      "temperature": 700,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "eezo",
+      "temperature": 450,
+      "viscosity": 1000,
+      "light": 0
+    },
+    {
+      "id": "triberium",
+      "temperature": 550,
+      "viscosity": 9000,
+      "light": 10
+    },
+    {
+      "id": "fractum",
+      "temperature": 750,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "violium",
+      "temperature": 850,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "proxii",
+      "temperature": 750,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "tritonite",
+      "temperature": 550,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "ignitz",
+      "temperature": 950,
+      "viscosity": 6000,
+      "light": 10
+    },
+    {
+      "id": "imperomite",
+      "temperature": 900,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "solarium",
+      "temperature": 1500,
+      "viscosity": 2000,
+      "light": 10
+    },
+    {
+      "id": "nihilite",
+      "temperature": 580,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "dyonite",
+      "temperature": 660,
+      "viscosity": 7000,
+      "light": 10
+    },
+    {
+      "id": "nucleum",
+      "temperature": 490,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "lumix",
+      "temperature": 450,
+      "viscosity": 8000,
+      "light": 10
+    },
+    {
+      "id": "seismum",
+      "temperature": 720,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "astrium",
+      "temperature": 680,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "niob",
+      "temperature": 550,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "yrdeen",
+      "temperature": 710,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "iox",
+      "temperature": 900,
+      "viscosity": 10000,
+      "light": 10
+    },
+    {
+      "id": "meteorite",
+      "temperature": 950,
+      "viscosity": 7000,
+      "light": 10
+    },
+    {
+      "id": "obsidiorite",
+      "temperature": 1050,
+      "viscosity": 7000,
+      "light": 10
+    },
+    {
+      "id": "magma",
+      "temperature": 2000,
+      "viscosity": 5000,
+      "light": 10
+    },
+    {
+      "id": "nitronite",
+      "temperature": 3100,
+      "viscosity": 5000,
+      "light": 10
+    },
+    {
+      "id": "dilithium",
+      "temperature": 1500,
+      "viscosity": 5000,
+      "light": 10
+    },
+    {
+      "id": "ardite",
+      "temperature": 860,
+      "viscosity": 6000,
+      "light": 10
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+EOTP Core 0.0.270-dev, source edition
+Copyright (c) 2026 EOTP contributors. EOTP-owned source is distributed under GPL-3.0-only.
+Public source adaptation dated 2026-12-29. No warranty is provided.
+The original authors retain the rights identified in the source headers and notices/README.md.
+The source includes adaptations for NeoForge 1.21.1. Art, music, game files and the pack are excluded.
+The public tree isolates two optional Applied Effect terminal bridges, uses an independent wing layer,
+and supplies a source-only build with dependency locks and a portable test selection.

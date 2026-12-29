@@ -1,0 +1,21 @@
+plugins { id 'java-library'; id 'net.neoforged.moddev' }
+version = '0.3.7-dev'
+group = 'dev.eotp.moreplanets'
+base { archivesName = 'MorePlanets-Stellaris' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+repositories { mavenCentral() }
+neoForge { version = '21.1.265'; accessTransformers { file('src/main/resources/META-INF/accesstransformer.cfg') }; mods { moreplanets { sourceSet sourceSets.main } } }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Resolve from the exact input list used by Core.
+def needed = ['stellaris-', 'curios-neoforge-', 'jei-1.21.1-neoforge-', 'Jade-1.21.1-NeoForge-']
+def names = new groovy.json.JsonSlurper().parse(rootProject.file('gradle/public-libraries.json')).keySet()
+dependencies {
+    compileOnly files(names.findAll { name -> needed.any { name.startsWith(it) } }
+            .collect { new File(rootProject.ext.eotpBuildModsDirectory, it) })
+}
+tasks.named('compileJava') { dependsOn rootProject.tasks.named('verifyPublicInputs') }
+tasks.named('jar', Jar) {
+    from(rootProject.file('notices/moreplanets'))
+    from(rootProject.file('LICENSE'), rootProject.file('NOTICE'))
+}

@@ -1,0 +1,11 @@
+EOTP dimension ports for Minecraft 1.21.1 (new-save development series)
+
+BetterEnd 21.0.39: https://github.com/Reijin2312/BetterEnd-New-Dawn/tree/db760cdbb1b44d0eb59a339a3fcfd596a45f581e
+BetterNether 21.0.30: https://github.com/Reijin2312/BetterNether-New-Dawn/tree/8400ff46fd2ec609e8e24b6a6c9a24509bc4b164
+Eden Ring Reforked 21.0.0: https://github.com/ErzeKawek/EdenRing-Reforked (paulevs, y3z0n, Firel, Erzekawek, ChristopherJ123, OpenBagTwo, Villhume). Local NeoForge port of revision 547756f4f62ab6a02fb119ed695c3789b3ba8fba.
+OpenSimplex by Kurt Spencer, plus distance operators and math from Team BetterX BCLib. Source revision 04f705786523e9bfe151ade39679455bc0764ae2. The port adapts terrain mathematics and the two-input alloy recipe. The biome grid also adapts WorldWeaver hex-map algorithms, under the attached MIT license.
+See the accompanying license texts. BetterEnd and BetterNether separately enumerate CC BY-NC-SA 4.0 assets in LICENSE.ASSETS. Attribution: Team BetterX.
+
+EOTP adapted island generation, seeded cave generation, material and machine registration, furnace menus and inventories, regional biome placement and surface rules to NeoForge, KubeJS, LDLib2 and TerraBlender. Upstream block textures are unmodified. Model, recipe and biome registry references were changed. The port adapts Eden biomes, sky and portal, gravity devices, the BetterEnd forge and ruined bridge, and BetterNether furnace and crimson pine templates. Biome contents remain partial in this development edition.
+Further adaptations include Eden's terrain decorators and vegetation, BetterEnd's Painted Mountains, and BetterNether's brewing stand, wart tree, ghast hive template and chest loot. Template palette and loot identifiers use the new namespaces.
+Preview 3 adapts the Eden guide, its loot integration and botanical paintings, BetterEnd shrubland vegetation and pedestal variants, and BetterNether glowing forest templates and firefly behavior, sound and rendering. Guide navigation, resource bindings and hanging entity bounds were adapted for the port. Two cave entries supplement the original guide.

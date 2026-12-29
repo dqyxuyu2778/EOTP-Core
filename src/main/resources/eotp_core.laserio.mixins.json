@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "dev.eotp.core.compat.laserio.mixin",
+  "mixins": ["NodeDispatchMixin", "OpenCardMixin", "LegacyEditMixin", "ClonerGuardMixin", "LumenContentsAccessor"],
+  "client": ["BeamMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

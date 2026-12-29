@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.compat.avaritia.mixin",
+  "plugin": "dev.eotp.core.compat.avaritia.AvaritiaCompatibility",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "InfinityGlowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

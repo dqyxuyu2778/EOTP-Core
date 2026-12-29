@@ -1,0 +1,94 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_DRAGON_TREE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_dragon_tree"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_END_LOTUS",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_end_lotus"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_HELIX_TREE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_helix_tree"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_JELLYSHROOM",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_jellyshroom"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_LACUGROVE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_lacugrove"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_LUCERNIA",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_lucernia"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_MOSSY_GLOWSHROOM",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_mossy_glowshroom"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_PYTHADENDRON",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_pythadendron"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_TENANEA",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_tenanea"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTEREND_BETTEREND_UMBRELLA_TREE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betterend_umbrella_tree"
+      }
+    }
+  ]
+}

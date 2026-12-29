@@ -1,0 +1,6 @@
+TAIGA / Tinkers Alloying Addon material definitions, recipes and world generation port.
+Original authors: TAIGA contributors (sosnitzka and contributors).
+Upstream: https://somegit.dev/TAIGA/TAIGA
+Revision: 4ba49b23a3683146e0164a55df0a11f4dfc1abf5
+TAIGA-derived portions are GPL-3.0-only; see LICENSE.txt. Core-specific rendering/registry adaptation and newly redrawn textures accompany this port.
+Modified for Minecraft 1.21.1 NeoForge; Tinkers equipment and traits are not included.

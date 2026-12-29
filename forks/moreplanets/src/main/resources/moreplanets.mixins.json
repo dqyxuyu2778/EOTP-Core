@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dev.eotp.moreplanets.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LevelWeatherAccessor",
+    "ServerLevelWeatherMixin",
+    "PlanetFishingMixin",
+    "StellarisEquipmentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "TranslucentArmorMixin"
+  ]
+}

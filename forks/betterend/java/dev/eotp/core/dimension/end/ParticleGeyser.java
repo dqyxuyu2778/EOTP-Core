@@ -1,0 +1,93 @@
+package dev.eotp.core.dimension.end;
+
+import net.minecraft.util.Mth;
+
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.particle.*;
+import net.minecraft.core.BlockPos.MutableBlockPos;
+import net.minecraft.core.particles.SimpleParticleType;
+
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
+
+@OnlyIn(Dist.CLIENT)
+public class ParticleGeyser extends TextureSheetParticle {
+    private final MutableBlockPos mut = new MutableBlockPos();
+    private boolean changeDir = false;
+    private boolean check = true;
+
+    protected ParticleGeyser(
+            ClientLevel world,
+            double x,
+            double y,
+            double z,
+            double vx,
+            double vy,
+            double vz,
+            SpriteSet sprites
+    ) {
+        super(world, x, y, z, vx, vy, vz);
+        pickSprite(sprites);
+        this.lifetime = Mth.nextInt(random,400,800);
+        this.quadSize = Mth.nextFloat(random,0.5F,1.0F);
+        this.xd = vx;
+        this.zd = vz;
+        this.yo = y - 0.125;
+    }
+
+    @Override
+    public void tick() {
+
+        if (this.yo == this.y || this.age > this.lifetime) {
+            this.remove();
+        } else {
+            if (this.age >= this.lifetime - 200) {
+                this.setAlpha((this.lifetime - this.age) / 200F);
+            }
+
+            this.quadSize += 0.005F;
+            this.yd = 0.125;
+
+            if (changeDir) {
+                changeDir = false;
+                check = false;
+                this.xd += Mth.nextDouble(random,-0.2,0.2);
+                this.zd += Mth.nextDouble(random,-0.2,0.2);
+            } else if (check) {
+                changeDir = level.getBlockState(mut.set(x, y, z)).getFluidState().isEmpty();
+                this.xd = 0;
+                this.zd = 0;
+            }
+        }
+        super.tick();
+    }
+
+    @Override
+    public ParticleRenderType getRenderType() {
+        return ParticleRenderType.PARTICLE_SHEET_TRANSLUCENT;
+    }
+
+    @OnlyIn(Dist.CLIENT)
+    public static class FactoryGeyser implements ParticleProvider<SimpleParticleType> {
+
+        private final SpriteSet sprites;
+
+        public FactoryGeyser(SpriteSet sprites) {
+            this.sprites = sprites;
+        }
+
+        @Override
+        public Particle createParticle(
+                SimpleParticleType type,
+                ClientLevel world,
+                double x,
+                double y,
+                double z,
+                double vX,
+                double vY,
+                double vZ
+        ) {
+            return new ParticleGeyser(world, x, y, z, 0, 0.125, 0, sprites);
+        }
+    }
+}

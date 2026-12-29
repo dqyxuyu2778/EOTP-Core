@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.client.skilltree.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "KeysMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,60 @@
+package dev.eotp.core.dimension.structure;
+import dev.eotp.core.dimension.ecology.*;
+
+import dev.eotp.core.dimension.eden.MHelper;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.LevelHeightAccessor;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.chunk.ChunkGenerator;
+import net.minecraft.world.level.levelgen.Heightmap.Types;
+import net.minecraft.world.level.levelgen.RandomState;
+import net.minecraft.world.level.levelgen.structure.StructureType;
+import net.minecraft.world.level.levelgen.structure.pieces.StructurePiecesBuilder;
+
+public class MegaLakeSmallStructure extends FeatureBaseStructure {
+    static final com.mojang.serialization.MapCodec<MegaLakeSmallStructure> CODEC=simpleCodec(MegaLakeSmallStructure::new);
+    public MegaLakeSmallStructure(StructureSettings s) {
+        super(s);
+    }
+
+    @Override
+    public StructureType<MegaLakeSmallStructure> type() {
+        return LakeRegistration.MEGALAKE_SMALL.get();
+    }
+
+    protected void generatePieces(StructurePiecesBuilder structurePiecesBuilder, GenerationContext context) {
+        final RandomSource random = context.random();
+        final ChunkPos chunkPos = context.chunkPos();
+        final ChunkGenerator chunkGenerator = context.chunkGenerator();
+        final LevelHeightAccessor levelHeightAccessor = context.heightAccessor();
+        final RandomState rState = context.randomState();
+
+
+        int x = chunkPos.getBlockX(MHelper.randRange(4, 12, random));
+        int z = chunkPos.getBlockZ(MHelper.randRange(4, 12, random));
+        int y = chunkGenerator.getBaseHeight(x, z, Types.WORLD_SURFACE_WG, levelHeightAccessor, rState);
+
+        Holder<Biome> biome = getNoiseBiome(chunkGenerator, rState, x >> 2, y >> 2, z >> 2);
+        if (y > 5) {
+            float radius = MHelper.randRange(20, 40, random);
+            float depth = MHelper.randRange(5, 10, random);
+            // Support gate (see MegaLakeStructure): reject when any lake corner sits more than 6
+            // blocks below the water level - the lake would hang over a drop.
+            final int dist = MHelper.floor(radius);
+            final int[][] corners = {{-dist, 0}, {dist, 0}, {0, -dist}, {0, dist}};
+            for (int[] o : corners) {
+                int h = chunkGenerator.getBaseHeight(x + o[0], z + o[1], Types.WORLD_SURFACE_WG, levelHeightAccessor, rState);
+                if (h < y - 6) return;
+            }
+            // Each lake keeps its own water level; overlapping bowls are kept from floating over one
+            // another by the piece's downward grounding, not by merging water levels.
+            LakePiece piece = new LakePiece(new BlockPos(x, y, z), radius, depth, random, biome, y);
+            structurePiecesBuilder.addPiece(piece);
+        }
+
+        //this.calculateBoundingBox();
+    }
+}

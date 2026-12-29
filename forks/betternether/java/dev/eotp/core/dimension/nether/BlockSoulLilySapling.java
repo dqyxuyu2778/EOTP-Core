@@ -1,0 +1,89 @@
+package dev.eotp.core.dimension.nether;
+import dev.eotp.core.dimension.ecology.nether.NetherBlocksHelper;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.BonemealableBlock;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+import org.jetbrains.annotations.NotNull;
+
+public class BlockSoulLilySapling extends Block implements BonemealableBlock {
+    private static final VoxelShape SHAPE = box(4, 0, 4, 12, 14, 12);
+
+
+    public BlockSoulLilySapling() {
+        super(Properties.ofFullCopy(Blocks.OAK_SAPLING).randomTicks()
+                .mapColor(MapColor.COLOR_ORANGE)
+                .noLootTable()
+        );
+
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState state, BlockGetter view, BlockPos pos, CollisionContext ePos) {
+        return SHAPE;
+    }
+
+
+    @Override
+    public BlockState updateShape(
+            BlockState state,
+            Direction facing,
+            BlockState neighborState,
+            LevelAccessor world,
+            BlockPos pos,
+            BlockPos neighborPos
+    ) {
+        if (!canSurvive(state, world, pos))
+            return Blocks.AIR.defaultBlockState();
+        else
+            return state;
+    }
+
+    @Override
+    public boolean isValidBonemealTarget(LevelReader world, BlockPos pos, BlockState state) {
+        return true;
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level world, RandomSource random, BlockPos pos, BlockState state) {
+        return random.nextFloat() < 0.45F;
+    }
+
+    protected boolean canGrowTerrain(Level world, RandomSource random, BlockPos pos, BlockState state) {
+        return world.getBlockState(pos.below()).is(NetherSeedlings.FERTILE)
+                ? (random.nextInt(8) == 0)
+                : (random.nextInt(16) == 0);
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel world, RandomSource random, BlockPos pos, BlockState state) {
+        world.setBlockAndUpdate(pos, NetherBlocksHelper.block("betternether:betternether/soul_lily").defaultBlockState());
+    }
+
+    @Override
+    public void randomTick(BlockState state, ServerLevel world, BlockPos pos, RandomSource random) {
+        super.randomTick(state, world, pos, random);
+        if (canGrowTerrain(world, random, pos, state))
+            performBonemeal(world, random, pos, state);
+    }
+    @Override public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        var soil = level.getBlockState(pos.below());
+        return soil.is(NetherSeedlings.SOUL) || soil.is(NetherSeedlings.FERTILE);
+    }
+}

@@ -1,0 +1,4 @@
+Confluence: Otherworld 1.2.13, Confluence Team.
+https://modrinth.com/mod/confluence/version/RCgvfo2f
+Selected fragment and soul textures and models retain the upstream asset license (CC BY-NC-SA 4.0). Resource references are adapted to the eotp_core namespace.
+Metal shortswords and broadswords use the upstream statistics, textures and shaped recipes. Weapon adaptations by EOTP. Source: https://github.com/Magic-team-jvav/confluence

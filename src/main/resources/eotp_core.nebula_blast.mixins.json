@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.integration.ae2.nebula.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["NebulaTransformMixin"],
+  "injectors": {"defaultRequire": 1}
+}

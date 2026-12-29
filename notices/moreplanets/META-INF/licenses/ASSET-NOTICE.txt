@@ -1,0 +1,14 @@
+More Planets - Stellaris adaptation (unofficial)
+Upstream: https://github.com/SteveKunG/MorePlanets
+Branch: 1.12.2
+Commit: 2b7beee3cad2892476f4a96d90ebfedd1dbb0975
+Original author: Wasinthorn Suksri (SteveKunG). MIT license retained.
+Selected original textures, names, resource identities and ore parameters are adapted.
+Minecraft/NeoForge/Stellaris provide world generation, travel, oxygen and recipe systems.
+Not affiliated with or endorsed by the original authors.
+
+Minecraft 1.21.1 block-texture derivatives: Mojang Studios / Microsoft.
+The 29 recoloured block textures retain Minecraft pixel layouts and use More Planets colour references at the pack owner's request. These base game assets are not relicensed by the upstream More Planets MIT notice.
+Mob/item textures and selected sounds remain from the pinned MIT upstream.
+
+The full-port implementation also recolours vanilla 1.21.1 ingot/mineral item sprites and additional planetary building blocks. These Minecraft-derived images remain subject to Mojang/Microsoft rights; they are not relicensed as MIT. See verification texture manifests for source mappings.

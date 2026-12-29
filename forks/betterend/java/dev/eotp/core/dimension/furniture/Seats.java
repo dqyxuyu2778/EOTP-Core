@@ -1,0 +1,140 @@
+package dev.eotp.core.dimension.furniture;
+
+import dev.eotp.core.dimension.ForkContent;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.*;
+
+public final class Seats {
+    private static final ForkContent.RegistryGroup<EntityType<?>> ENTITIES=ForkContent.create(Registries.ENTITY_TYPE);
+    public static final DeferredHolder<EntityType<?>,EntityType<EntityChair>> ENTITY=ENTITIES.register("port_seat",
+        ()->EntityType.Builder.of(EntityChair::new,MobCategory.MISC).sized(0.25F,0.25F).build("betterend:port_seat"));
+
+    public static void register(IEventBus bus) {
+        ENTITIES.register(bus);
+        for (String id : java.util.List.of(
+            "edenring/auritis_bar_stool",
+            "edenring/auritis_chair",
+            "edenring/auritis_taburet",
+            "edenring/balloon_mushroom_bar_stool",
+            "edenring/balloon_mushroom_chair",
+            "edenring/balloon_mushroom_taburet",
+            "edenring/brain_tree_bar_stool",
+            "edenring/brain_tree_chair",
+            "edenring/brain_tree_taburet",
+            "edenring/pulse_tree_bar_stool",
+            "edenring/pulse_tree_chair",
+            "edenring/pulse_tree_taburet",
+            "betterend/dragon_tree_bar_stool",
+            "betterend/dragon_tree_chair",
+            "betterend/dragon_tree_taburet",
+            "betterend/end_lotus_bar_stool",
+            "betterend/end_lotus_chair",
+            "betterend/end_lotus_taburet",
+            "betterend/helix_tree_bar_stool",
+            "betterend/helix_tree_chair",
+            "betterend/helix_tree_taburet",
+            "betterend/jellyshroom_bar_stool",
+            "betterend/jellyshroom_chair",
+            "betterend/jellyshroom_taburet",
+            "betterend/lacugrove_bar_stool",
+            "betterend/lacugrove_chair",
+            "betterend/lacugrove_taburet",
+            "betterend/lucernia_bar_stool",
+            "betterend/lucernia_chair",
+            "betterend/lucernia_jellyshroom_bar_stool",
+            "betterend/lucernia_jellyshroom_taburet",
+            "betterend/lucernia_taburet",
+            "betterend/mossy_glowshroom_bar_stool",
+            "betterend/mossy_glowshroom_chair",
+            "betterend/mossy_glowshroom_taburet",
+            "betterend/pythadendron_bar_stool",
+            "betterend/pythadendron_chair",
+            "betterend/pythadendron_taburet",
+            "betterend/tenanea_bar_stool",
+            "betterend/tenanea_chair",
+            "betterend/tenanea_taburet",
+            "betterend/umbrella_tree_bar_stool",
+            "betterend/umbrella_tree_chair",
+            "betterend/umbrella_tree_taburet",
+            "betternether/taburet_cincinnasite",
+            "betternether/chair_cincinnasite",
+            "betternether/bar_stool_cincinnasite",
+            "betternether/acacia_bar_stool",
+            "betternether/acacia_chair",
+            "betternether/acacia_taburet",
+            "betternether/anchor_tree_bar_stool",
+            "betternether/anchor_tree_chair",
+            "betternether/anchor_tree_taburet",
+            "betternether/bamboo_bar_stool",
+            "betternether/bamboo_chair",
+            "betternether/bamboo_taburet",
+            "betternether/birch_bar_stool",
+            "betternether/birch_chair",
+            "betternether/birch_taburet",
+            "betternether/cherry_bar_stool",
+            "betternether/cherry_chair",
+            "betternether/cherry_taburet",
+            "betternether/crimson_bar_stool",
+            "betternether/crimson_chair",
+            "betternether/crimson_taburet",
+            "betternether/dark_oak_bar_stool",
+            "betternether/dark_oak_chair",
+            "betternether/dark_oak_taburet",
+            "betternether/gloomwood_bar_stool",
+            "betternether/gloomwood_chair",
+            "betternether/gloomwood_dark_bar_stool",
+            "betternether/gloomwood_dark_chair",
+            "betternether/gloomwood_dark_taburet",
+            "betternether/gloomwood_taburet",
+            "betternether/jungle_bar_stool",
+            "betternether/jungle_chair",
+            "betternether/jungle_taburet",
+            "betternether/mangrove_bar_stool",
+            "betternether/mangrove_chair",
+            "betternether/mangrove_taburet",
+            "betternether/mushroom_fir_bar_stool",
+            "betternether/mushroom_fir_chair",
+            "betternether/mushroom_fir_taburet",
+            "betternether/nether_mushroom_bar_stool",
+            "betternether/nether_mushroom_chair",
+            "betternether/nether_mushroom_taburet",
+            "betternether/nether_reed_bar_stool",
+            "betternether/nether_reed_chair",
+            "betternether/nether_reed_taburet",
+            "betternether/nether_sakura_bar_stool",
+            "betternether/nether_sakura_chair",
+            "betternether/nether_sakura_taburet",
+            "betternether/oak_bar_stool",
+            "betternether/oak_chair",
+            "betternether/oak_taburet",
+            "betternether/rubeus_bar_stool",
+            "betternether/rubeus_chair",
+            "betternether/rubeus_taburet",
+            "betternether/spruce_bar_stool",
+            "betternether/spruce_chair",
+            "betternether/spruce_taburet",
+            "betternether/stalagnate_bar_stool",
+            "betternether/stalagnate_chair",
+            "betternether/stalagnate_taburet",
+            "betternether/warped_bar_stool",
+            "betternether/warped_chair",
+            "betternether/warped_taburet",
+            "betternether/wart_bar_stool",
+            "betternether/wart_chair",
+            "betternether/wart_taburet",
+            "betternether/willow_bar_stool",
+            "betternether/willow_chair",
+            "betternether/willow_taburet")) {
+            var block=ForkContent.BLOCKS.register(id,()->{
+                boolean rock=id.contains("cincinnasite")||id.contains("brain_tree")||id.contains("brick")||id.contains("bone")||id.contains("basalt")||id.contains("stone")||id.contains("quartz");
+                var properties=BlockBehaviour.Properties.ofFullCopy(rock?Blocks.STONE:Blocks.OAK_PLANKS);
+                return (id.endsWith("_chair") || id.startsWith("betternether/chair_"))?new PortSeatBlock.Backed(properties):new PortSeatBlock(properties,false,(id.endsWith("_bar_stool") || id.startsWith("betternether/bar_stool_")));
+            });
+            ForkContent.ITEMS.registerSimpleBlockItem(block);
+        }
+    }
+}

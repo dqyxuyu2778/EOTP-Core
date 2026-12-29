@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.p2p.mixin.card",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PairingGuard"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,40 @@
+def names = [betterend: 'BetterEnd-EOTP', betternether: 'BetterNether-EOTP', edenring: 'Eden Ring-EOTP']
+def root = 'dev/eotp/core/dimension/'
+def specialized = [betternether: [root+'nether/**', root+'structure/city/**'], edenring: [root+'eden/**']]
+
+def embedded = names.collect { id, title ->
+    sourceSets.main.java.srcDir("forks/${id}/java")
+    tasks.register("${id}ForkJar", Jar) {
+        dependsOn tasks.named('compileJava')
+        archiveFileName.set(title+'.jar')
+        destinationDirectory.set(layout.buildDirectory.dir('dimension-forks'))
+        manifest.attributes('Automatic-Module-Name': "dev.eotp.forks.${id}")
+        from(sourceSets.main.output.classesDirs) {
+            include "dev/eotp/forks/${id}/**"
+            if (id=='betterend') {
+                include root+'**'
+                exclude specialized.values().flatten()
+            } else include specialized[id]
+        }
+        from("forks/${id}/resources")
+        from('notices/META-INF/licenses/dimension-ports') { into 'META-INF/licenses/dimension-ports' }
+        from('LICENSE', 'NOTICE')
+    }
+}
+tasks.named('jar') {
+    exclude 'dev/eotp/core/dimension/**', 'dev/eotp/forks/**'
+    embedded.each { nested ->
+        dependsOn nested
+        from(nested.flatMap { it.archiveFile }) { into 'META-INF/jarjar' }
+    }
+}
+
+evaluationDependsOn(':moreplanets')
+def morePlanetsJar = project(':moreplanets').tasks.named('jar', Jar)
+tasks.named('jar') {
+    dependsOn morePlanetsJar
+    from(morePlanetsJar.flatMap { it.archiveFile }) {
+        into 'META-INF/jarjar'
+        rename { 'MorePlanets-EOTP.jar' }
+    }
+}

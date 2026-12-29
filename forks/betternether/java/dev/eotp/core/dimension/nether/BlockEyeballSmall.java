@@ -1,0 +1,67 @@
+package dev.eotp.core.dimension.nether;
+import dev.eotp.core.dimension.ecology.nether.NetherBlocksHelper;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.util.RandomSource;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
+
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+public class BlockEyeballSmall extends BlockEyeBase {
+    protected static final VoxelShape SHAPE = Block.box(4, 8, 4, 12, 16, 12);
+
+    public BlockEyeballSmall() {
+        super(Properties.ofFullCopy(Blocks.NETHER_WART)
+                .mapColor(MapColor.COLOR_BROWN)
+                .sound(SoundType.SLIME_BLOCK)
+                .strength(0.5F, 0.5F)
+        );
+    }
+
+    public VoxelShape getShape(BlockState state, BlockGetter view, BlockPos pos, CollisionContext ePos) {
+        return SHAPE;
+    }
+
+    @OnlyIn(Dist.CLIENT)
+    public void animateTick(BlockState state, Level world, BlockPos pos, RandomSource random) {
+        if (random.nextInt(5) == 0) {
+            double x = pos.getX() + random.nextDouble() * 0.5 + 0.25;
+            double y = pos.getY() + random.nextDouble() * 0.1 + 0.5;
+            double z = pos.getZ() + random.nextDouble() * 0.5 + 0.25;
+            world.addParticle(ParticleTypes.DRIPPING_WATER, x, y, z, 0, 0, 0);
+        }
+    }
+
+    public boolean canSuffocate(BlockState state, BlockGetter view, BlockPos pos) {
+        return false;
+    }
+
+    public boolean isSimpleFullBlock(BlockState state, BlockGetter view, BlockPos pos) {
+        return false;
+    }
+
+}

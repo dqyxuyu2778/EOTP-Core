@@ -1,0 +1,24 @@
+More Planets - Stellaris adaptation (unofficial)
+Upstream: https://github.com/SteveKunG/MorePlanets
+Branch: 1.12.2
+Commit: 2b7beee3cad2892476f4a96d90ebfedd1dbb0975
+Original author: Wasinthorn Suksri (SteveKunG). MIT license retained.
+Selected original textures, names, resource identities and ore parameters are adapted.
+Minecraft/NeoForge/Stellaris provide world generation, travel, oxygen and recipe systems.
+Not affiliated with or endorsed by the original authors.
+
+Minecraft 1.21.1 block-texture derivatives: Mojang Studios / Microsoft.
+The 29 recoloured block textures retain Minecraft pixel layouts and use More Planets colour references at the pack owner's request. These base game assets are not relicensed by the upstream More Planets MIT notice.
+Mob/item textures and selected sounds remain from the pinned MIT upstream.
+
+Juicer encounter geometry, animation, texture and ground behavior adapted from Galacticraft Legacy 4.0.7, Copyright (c) 2023 Team Galacticraft, MIT. Source: https://github.com/TeamGalacticraft/Galacticraft-Legacy . Only the Nibiru-used encounter is included; no Galacticraft machines.
+
+FiniteGasBlock.java adapts Minecraft Forge 1.12.x BlockFluidFinite.java (Minecraft Forge contributors, LGPL-2.1-only). Original algorithm and copyright header retained; D:/ reference excluded from release, adapted source included in sources JAR. Full license: META-INF/LICENSE-Forge-LGPL-2.1.txt. Other project files retain their original licenses.
+
+Purlonite barrier uses the Galacticraft Legacy 4.0.7 original power.png (Team Galacticraft, MIT), matching the original More Planets renderer reference.
+
+Crater noise and size definitions: Galacticraft Legacy 4.0.7 GradientNoise, FishyNoise, Evaluator, NoiseModule and EnumCraterSize (Team Galacticraft, MIT). Package renamed and documentation-only ReplaceWith annotations removed. Original crater placement/bowl logic from pinned More Planets. Native 1.21 terrain layout is not seed-identical.
+
+Tool and fruit item sprite derivatives use Minecraft 1.21.1 artwork (Mojang Studios / Microsoft). The five plate sprites are original pixel artwork referencing the visual style of AllTheOres 3.2.0.
+
+Additional 0.3.3 item, block and entity sprite derivatives use Minecraft 1.21.1 artwork (Mojang Studios / Microsoft). Upgrade icons are original pixel art referencing Pipez 1.2.31.

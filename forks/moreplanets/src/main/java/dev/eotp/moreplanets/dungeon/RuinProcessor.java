@@ -1,0 +1,11 @@
+package dev.eotp.moreplanets.dungeon;
+import com.mojang.serialization.*;import net.minecraft.core.*;import net.minecraft.core.registries.*;import net.minecraft.resources.*;import net.minecraft.tags.TagKey;import net.minecraft.world.level.*;import net.minecraft.world.level.block.*;import net.minecraft.world.level.levelgen.structure.templatesystem.*;import net.neoforged.neoforge.registries.*;
+/** Original electrical-fire ruin damage, plus explicit native replacements for non-machine GC materials. */
+public final class RuinProcessor extends StructureProcessor {
+ public static final MapCodec<RuinProcessor> CODEC=Codec.floatRange(0,1).fieldOf("integrity").xmap(RuinProcessor::new,p->p.integrity);
+ private static final DeferredRegister<StructureProcessorType<?>> TYPES=DeferredRegister.create(Registries.STRUCTURE_PROCESSOR,"moreplanets");
+ private static final java.util.function.Supplier<StructureProcessorType<RuinProcessor>> TYPE=TYPES.register("ruin_damage",()->()->CODEC);
+ private final float integrity;public RuinProcessor(float value){integrity=value;}public static void register(net.neoforged.bus.api.IEventBus bus){TYPES.register(bus);}
+ @Override protected StructureProcessorType<?> getType(){return TYPE.get();}
+ @Override public StructureTemplate.StructureBlockInfo processBlock(LevelReader level,BlockPos origin,BlockPos pivot,StructureTemplate.StructureBlockInfo local,StructureTemplate.StructureBlockInfo placed,StructurePlaceSettings settings){if(placed.state().is(Blocks.STRUCTURE_BLOCK))return placed;var random=settings.getRandom(placed.pos());if(integrity<1&&random.nextFloat()>integrity)return new StructureTemplate.StructureBlockInfo(placed.pos(),DungeonContent.block("electrical_fire").defaultBlockState(),null);if(integrity<.8F&&random.nextFloat()>integrity)return null;if(placed.nbt()!=null&&placed.nbt().contains("CommonBlockTag")){var tag=TagKey.create(Registries.BLOCK,ResourceLocation.parse(placed.nbt().getString("CommonBlockTag")));var block=BuiltInRegistries.BLOCK.getTag(tag).flatMap(set->set.stream().findFirst()).map(Holder::value).orElse(placed.state().getBlock());return new StructureTemplate.StructureBlockInfo(placed.pos(),block.defaultBlockState(),null);}return placed;}
+}

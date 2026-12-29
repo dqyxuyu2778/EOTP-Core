@@ -1,0 +1,62 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+// Rebuilds of the root JAR also embed three dimension JARs and :moreplanets:jar.
+allprojects {
+    tasks.withType(AbstractArchiveTask).configureEach {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+    }
+}
+version = '0.0.270-dev'
+group = 'dev.eotp'
+base { archivesName = 'EOTP_core' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+repositories { mavenCentral() }
+neoForge {
+    version = '21.1.265'
+    mods { eotp_core { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+ext.eotpBuildModsDirectory = file(providers.gradleProperty('apiDir').getOrElse('libs/api'))
+apply from: 'gradle/compile-inputs.gradle'
+// ModDevGradle attaches the game artifacts to the main source set.
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+def bladeFixture = providers.gradleProperty('bladeTestData')
+if (bladeFixture.isPresent()) {
+    tasks.named('processTestResources', ProcessResources) {
+        from(bladeFixture.get()) {
+            into 'data/eotp_core/trinity_material'
+            rename { 'path.bin' }
+        }
+    }
+}
+tasks.named('test') {
+    def testTmp = layout.buildDirectory.dir('tmp/core-tests')
+    doFirst { testTmp.get().asFile.mkdirs() }
+    systemProperty 'java.io.tmpdir', testTmp.get().asFile.absolutePath
+}
+
+// Separate the terminal integration from the base project. The external API is not redistributed.
+def terminalApi = providers.gradleProperty('appliedEffectJar')
+if (terminalApi.isPresent()) {
+    sourceSets.main.java.srcDir 'src/appliedEffect/java'
+    dependencies { compileOnly files(terminalApi.get()) }
+}
+tasks.named('processResources', ProcessResources) {
+    inputs.property('terminalEnabled', terminalApi.isPresent())
+    if (!terminalApi.isPresent()) {
+        filesMatching('eotp_core.artifice.mixins.json') {
+            filter { String line -> line.trim() in ['"PotionTerminalMixin",', '"PotionTerminalScreenMixin",'] ? null : line }
+        }
+    }
+}
+tasks.named('jar', Jar) {
+    archiveClassifier = 'code'
+    from('LICENSE', 'NOTICE')
+    from('notices') { into 'notices' }
+}
+apply from: 'forks/dimensions.gradle'

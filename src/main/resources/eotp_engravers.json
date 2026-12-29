@@ -1,0 +1,50 @@
+[
+  {
+    "key": "iron",
+    "uses": 250
+  },
+  {
+    "key": "golden",
+    "uses": 32
+  },
+  {
+    "key": "diamond",
+    "uses": 1561
+  },
+  {
+    "key": "netherite",
+    "uses": 2031
+  },
+  {
+    "key": "zanite",
+    "uses": 250
+  },
+  {
+    "key": "gravitite",
+    "uses": 1561
+  },
+  {
+    "key": "skyjade",
+    "uses": 512
+  },
+  {
+    "key": "stratus",
+    "uses": 2031
+  },
+  {
+    "key": "neptune",
+    "uses": 1561
+  },
+  {
+    "key": "valkyrie",
+    "uses": 2031
+  },
+  {
+    "key": "phoenix",
+    "uses": 2031
+  },
+  {
+    "key": "divine_domain",
+    "uses": 3072
+  }
+]

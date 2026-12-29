@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.dimension.machine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ForgeCookTimeMixin",
+    "ServerPlayerGameModeMixin",
+    "BlockBehaviourPropertiesAccessor",
+    "EndPodiumPortMixin",
+    "EndSpikePortMixin",
+    "EndDragonFightPortMixin",
+    "EndRespawnBeamPortMixin",
+    "EndPossibleBiomesPortMixin",
+    "EndMultiNoisePortMixin",
+    "ChorusFlowerBlockMixin",
+    "ChorusPlantBlockMixin",
+    "ChorusPlantFeatureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

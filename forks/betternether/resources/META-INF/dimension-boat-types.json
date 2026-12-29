@@ -1,0 +1,112 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_ANCHOR_TREE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_anchor_tree"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_CRIMSON",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_crimson"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_GLOOMWOOD",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_gloomwood"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_MUSHROOM_FIR",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_mushroom_fir"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_NETHER_MUSHROOM",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_nether_mushroom"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_NETHER_REED",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_nether_reed"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_NETHER_SAKURA",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_nether_sakura"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_RUBEUS",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_rubeus"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_STALAGNATE",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_stalagnate"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_WARPED",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_warped"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_WART",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_wart"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/vehicle/Boat$Type",
+      "name": "BETTERNETHER_BETTERNETHER_WILLOW",
+      "constructor": "(Ljava/util/function/Supplier;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Ljava/util/function/Supplier;Z)V",
+      "parameters": {
+        "class": "dev/eotp/core/dimension/furniture/BoatFamilies",
+        "method": "type_betternether_willow"
+      }
+    }
+  ]
+}

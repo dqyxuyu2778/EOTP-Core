@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.compat.reconstruction.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ConversionLensMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.progression.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InitialProgressAccess",
+    "OriginalMatrixAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

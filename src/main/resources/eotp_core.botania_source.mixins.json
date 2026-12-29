@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.botanical.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ArsSourceBridgeMixin",
+    "ManaNetworkBridgeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

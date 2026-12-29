@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.p2p.mixin.kinetic",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ShaftSocketMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

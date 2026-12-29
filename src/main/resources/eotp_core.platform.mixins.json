@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.eotp.core.botanical.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlatformPlateMixin",
+    "AlfheimPortalMixin",
+    "UnderworldSpreaderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "PlatformWispMixin",
+    "AlfheimPortalRendererMixin",
+    "UnderworldRendererMixin"
+  ]
+}

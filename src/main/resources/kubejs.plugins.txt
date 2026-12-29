@@ -1,0 +1,2 @@
+dev.eotp.core.compat.kubejs.ProcessingPlugin
+dev.eotp.core.compat.kubejs.ChemLibPlugin
