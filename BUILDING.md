@@ -1,4 +1,11 @@
-# Build EOTP-Core-Public
+# Build EOTP-Core
+
+Clone the standalone source repository with Git. No access to a modpack checkout is required.
+
+```sh
+git clone https://github.com/dqyxuyu2778/EOTP-Core.git
+cd EOTP-Core
+```
 
 Use a short local checkout path. Both projects are built with Java 21, Gradle 8.14.3, NeoForge 21.1.265 and Minecraft 1.21.1. The first build needs network access to Gradle, Maven and Minecraft artifact servers. The wrapper checks the archive against the [Gradle distribution checksum](https://gradle.org/release-checksums/). Git, Python 3.10+ and a JDK 21 are required.
 
@@ -52,7 +59,7 @@ The expected result is `../iceandfire-source/build/libs/iceandfire-eotp-2.2.3-eo
 
 ## 3. Build and run the portable tests
 
-From the root of `EOTP-Core-Public` on Linux or macOS, run
+From the root of `EOTP-Core` on Linux or macOS, run
 
 ```sh
 ./gradlew "-PapiDir=../build-inputs/core" "-PiceAndFireJar=../iceandfire-source/build/libs/iceandfire-eotp-2.2.3-eotp.11.jar" clean build

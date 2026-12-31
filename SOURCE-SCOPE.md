@@ -2,6 +2,10 @@
 
 This is a standalone source snapshot of the EOTP Core 0.0.270-dev development tree for the paired MMCR EOTP Edition. Its Git history starts with the reviewed source export. No pack repository, personal machine settings, credentials or previous commits are required to use the build.
 
+## Standalone repository · 2026-12-31
+
+This update adds the EOTP Lychee slot adapter, client registration, related page changes and standalone tests to the existing public source history. It preserves the public build inputs, notices and optional terminal boundary. No modpack checkout or game assets are part of the update.
+
 ## Changes for the public tree · 2026-12-29
 
 - The Gradle build compiles the Core and dimension code with explicit, checksum-locked third-party inputs. It retains the four nested *source-built* modules and their metadata. The pack deployment, external music validation, image processing and test tasks that depend on a game installation are omitted.

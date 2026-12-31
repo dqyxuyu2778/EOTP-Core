@@ -1,6 +1,7 @@
 package dev.eotp.core.compat.lychee;
 
 import dev.eotp.core.engraving.CircuitScene;
+import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import net.createmod.ponder.api.level.PonderLevel;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
@@ -12,10 +13,10 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.level.block.state.BlockState;
 import org.joml.Matrix4f;
-import snownee.lychee.client.gui.InteractiveRenderElement;
 import snownee.lychee.client.gui.RenderElement;
 import snownee.lychee.compat.recipeviewer.SlotType;
 import snownee.lychee.compat.recipeviewer.category.RvCategory;
+import snownee.lychee.compat.recipeviewer.category.RvCategoryLayoutBuilder;
 import snownee.lychee.compat.recipeviewer.category.RvCategoryWidgetBuilder;
 import snownee.lychee.compat.recipeviewer.jei.LycheeJEIPlugin;
 import snownee.lychee.util.context.LycheeContext;
@@ -23,47 +24,37 @@ import snownee.lychee.util.predicates.BlockPredicateExtensions;
 import snownee.lychee.util.recipe.BlockKeyableRecipe;
 import snownee.lychee.util.recipe.ILycheeRecipe;
 
-import static net.minecraft.client.gui.screens.Screen.getTooltipFromItem;
-
 /** Block lookups belong to Lychee. Only the visual sequence lives inside a Ponder level. */
 record ConversionCard(String kind, BlockKeyableRecipe recipe, BlockState target, BlockState replacement,
-                      ItemStack result) {
+                      ItemStack result, ItemStack returned) {
     boolean explosion() { return kind.equals("gem") || kind.equals("annihilation"); }
     boolean multiple() { return kind.equals("immersed") && recipe.getIngredients().size() > 1; }
     int inputY() { return kind.equals("capture") ? 38 : multiple() ? 25 : 26; }
 
-    <R extends ILycheeRecipe<LycheeContext>> void addWidgets(RvCategoryWidgetBuilder<R> builder, RecipeHolder<R> holder) {
+    void addSlots(IRecipeLayoutBuilder layout, RvCategoryLayoutBuilder<?> builder) {
+        var slots = new ConversionSlots(layout, LycheeJEIPlugin.slot(SlotType.NORMAL));
         switch (kind) {
             case "annihilation" -> {
-                catalyst(builder, "black_hole_tnt", 10);
-                catalyst(builder, "white_hole_tnt", 29);
+                slots.trigger(tnt("black_hole_tnt"), 10);
+                slots.trigger(tnt("white_hole_tnt"), 29);
             }
-            case "gem" -> catalyst(builder, "gem_tnt", 20);
+            case "gem" -> slots.trigger(tnt("gem_tnt"), 20);
         }
-        // The display recipe's mob_jar block predicate is a placeholder, not a second jar.
-        if (!kind.equals("capture")) block(builder, target, 20, multiple() ? 58 : 50, false);
+        // The capture recipe uses a dummy mob_jar block predicate. Its one real jar is already in the input group.
+        if (!kind.equals("capture")) {
+            var helper = builder.helper();
+            slots.target(target, multiple(), () -> BlockPredicateExtensions.getTooltips(target, recipe.blockPredicate(), helper));
+        }
+        slots.results(replacement, result, returned);
+    }
+
+    private static ItemStack tnt(String id) {
+        return BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath("eotp_core", id)).getDefaultInstance();
+    }
+
+    <R extends ILycheeRecipe<LycheeContext>> void addWidgets(RvCategoryWidgetBuilder<R> builder, RecipeHolder<R> holder) {
         if (RvCategory.needInfo(recipe)) builder.addElement(RvCategory.infoIcon(holder).at(158, 4));
         builder.addElement(new View(this).at(37, 2).withSize(96, 72));
-    }
-
-    private void catalyst(RvCategoryWidgetBuilder<?> builder, String id, int x) {
-        var tnt = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("eotp_core", id));
-        block(builder, tnt.defaultBlockState(), x, 26, true);
-    }
-
-    private void block(RvCategoryWidgetBuilder<?> b, BlockState state, int x, int y, boolean catalyst) {
-        var fluid = state.getFluidState();
-        var item = new ItemStack(fluid.isEmpty() ? state.getBlock().asItem() : fluid.getType().getBucket());
-        var slot = LycheeJEIPlugin.slot(SlotType.NORMAL);
-        var icon = InteractiveRenderElement.create(g -> {
-            slot.draw(g, 0, 0);
-            g.renderItem(item, 1, 1);
-        });
-        icon.onInput(b.helper().inputOnBlock(() -> state));
-        icon.onTooltip(() -> catalyst || kind.equals("circuit")
-                ? getTooltipFromItem(Minecraft.getInstance(), item)
-                : BlockPredicateExtensions.getTooltips(state, recipe.blockPredicate(), b.helper()));
-        b.addElement(icon.at(x - 9, y - 9).withSize(18));
     }
 
     @FunctionalInterface

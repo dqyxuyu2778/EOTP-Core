@@ -1,6 +1,7 @@
 package dev.eotp.core.compat.lychee;
 
 import dev.eotp.core.engraving.CircuitScene;
+import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -10,6 +11,8 @@ import org.joml.Vector2f;
 import snownee.lychee.RecipeTypes;
 import snownee.lychee.action.DropItem;
 import snownee.lychee.action.PlaceBlock;
+import snownee.lychee.action.input.SetItem;
+import snownee.lychee.compat.recipeviewer.category.RvCategoryBuilder;
 import snownee.lychee.compat.recipeviewer.category.RvCategory;
 import snownee.lychee.compat.recipeviewer.category.RvCategoryInstanceImpl;
 import snownee.lychee.compat.recipeviewer.category.RvCategoryInstanceProviders;
@@ -25,7 +28,7 @@ import snownee.lychee.util.recipe.LycheeRecipeType;
 import java.util.List;
 
 /** One Lychee recipe, one normal JEI adapter. No second JEI plugin or mirrored recipe registry. */
-final class LycheePages {
+public final class LycheePages {
     private LycheePages() {}
 
     static void install() {
@@ -57,8 +60,8 @@ final class LycheePages {
 
                 @Override
                 public void configureDecorations(RvCategoryWidgetBuilder<R> builder, RecipeHolder<R> holder) {
-                    var page = resolve(holder);
-                    if (page == null || !builder.renderDefault()) {
+                    var page = resolve(builder, holder);
+                    if (page == null) {
                         super.configureDecorations(builder, holder);
                         return;
                     }
@@ -103,18 +106,25 @@ final class LycheePages {
 
         @Override
         public void configureLayout(RvCategoryLayoutBuilder<R> builder, RecipeHolder<R> holder) {
-            var page = resolve(holder);
-            if (page == null || !builder.renderDefault()) {
-                original.configureLayout(builder, holder);
-                return;
-            }
-            R value = holder.value();
-            if (!page.explosion()) builder.ingredientGroup(value, new Vector2f(20, page.inputY()));
-            builder.actionGroup(value, new Vector2f(page.kind().equals("aurora") ? 149 : 151, 38));
+            original.configureLayout(builder, holder);
         }
     }
 
-    private static ConversionCard resolve(RecipeHolder<? extends ILycheeRecipe<LycheeContext>> holder) {
+    public static <R extends ILycheeRecipe<LycheeContext>> boolean bindSlots(
+            RvCategory<R> category, RvCategoryLayoutBuilder<R> builder, RecipeHolder<R> holder,
+            IRecipeLayoutBuilder slots) {
+        if (!(category instanceof Layout<?>)) return false;
+        var page = resolve(builder, holder);
+        if (page == null) return false;
+        if (!page.explosion()) builder.ingredientGroup(holder.value(), new Vector2f(20, page.inputY()));
+        page.addSlots(slots, builder);
+        return true;
+    }
+
+    private static ConversionCard resolve(RvCategoryBuilder<?> builder,
+                                          RecipeHolder<? extends ILycheeRecipe<LycheeContext>> holder) {
+        if (!builder.renderDefault() || builder.decorations().containsKey("action_group")
+                || builder.decorations().containsKey("ingredient_group")) return null;
         if (!(holder.value() instanceof BlockKeyableRecipe recipe)) return null;
         String kind = switch (holder.id().toString()) {
             case "kubejs:trinity_material/transmute_holystone_display" -> "material";
@@ -139,21 +149,39 @@ final class LycheePages {
         BlockState target = states.getFirst();
         if (kind.equals("circuit") && !CircuitScene.supports(BuiltInRegistries.BLOCK.getKey(target.getBlock())))
             return null;
+        if (!kind.equals("capture") && !ConversionSlots.displayable(target)) return null;
+        // Fail over as a whole before adding a single slot. Alternative, conditional and
+        // multi-output action groups must retain Lychee's own logic and chance tooltips.
         BlockState replacement = null;
         ItemStack result = ItemStack.EMPTY;
+        ItemStack returned = ItemStack.EMPTY;
         for (var action : recipe.postActions()) {
             if (action instanceof PlaceBlock place) {
                 var variants = BlockPredicateExtensions.getShowcaseBlockStates(place.block());
-                if (!variants.isEmpty()) replacement = variants.getFirst();
-            } else if (action instanceof DropItem drop) {
+                if (replacement != null || variants.isEmpty()) return null;
+                replacement = variants.getFirst();
+                if (variants.size() > 1 && variants.stream().anyMatch(s -> !s.is(variants.getFirst().getBlock()))) return null;
+                // A hidden air replacement still matters for the hammer animation.
+                if (replacement.isAir()) continue;
+                if (action.hidden() || !ConversionSlots.displayable(replacement)) return null;
+            } else if (action.hidden()) {
+                continue;
+            } else if (action instanceof DropItem drop && result.isEmpty()) {
                 result = drop.itemStack();
+            } else if (action instanceof SetItem set && returned.isEmpty() && kind.equals("aurora")) {
+                returned = set.itemStack();
+            } else {
+                return null;
             }
+            if (action.commonProperties().icon() != null || !action.conditions().conditions().isEmpty()) return null;
         }
-        if (result.isEmpty() && (replacement == null || replacement.isAir())) return null;
-        if (replacement == null && switch (kind) {
+        boolean placed = replacement != null && !replacement.isAir();
+        if (placed && !result.isEmpty()) return null;
+        if (!placed && (result.isEmpty() || !returned.isEmpty())) return null;
+        if (!placed && switch (kind) {
             case "material", "spirit", "soul", "nebula", "gem", "annihilation", "aurora" -> true;
             default -> false;
         }) return null;
-        return new ConversionCard(kind, recipe, target, replacement, result);
+        return new ConversionCard(kind, recipe, target, replacement, result, returned);
     }
 }

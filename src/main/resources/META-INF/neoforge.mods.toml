@@ -327,6 +327,10 @@ config="eotp_core.platform.mixins.json"
 requiredMods=["botania"]
 
 [[mixins]]
+config="eotp_core.lychee_jei.mixins.json"
+requiredMods=["lychee","jei","ponder"]
+
+[[mixins]]
 config="eotp_core.plate_jei.mixins.json"
 requiredMods=["botania", "jei"]
 

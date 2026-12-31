@@ -1,4 +1,6 @@
-# EOTP Core · 公开源码
+# EOTP Core
+
+[独立源码仓库](https://github.com/dqyxuyu2778/EOTP-Core) · [构建指南](BUILDING.md) · [源码范围](SOURCE-SCOPE.md)
 
 面向 Minecraft 1.21.1、NeoForge 21.1.265 和 Java 21 的 EOTP 核心模组。当前公开版本为 `0.0.270-dev`，模组 ID 为 `eotp_core`。
 
@@ -15,6 +17,10 @@
 | [独立测试](src/test/java) | 不需要整合包存档、配方脚本或美术文件的测试 |
 
 [MMCR EOTP Edition](https://github.com/dqyxuyu2778/MMCR-EOTP-Edition) 包含多方块框架、Extra 扩展和相关的机器适配。构建时先编译 Core。Core 无需预装 MMCR 或独立 Extra。
+
+## 2026-12-31 更新
+
+同步 Lychee 6.7.3 的 JEI 槽位与悬停修正。方块和流体保留原有索引，返还容器独立占槽。相关客户端适配只在 Lychee、JEI 和 Ponder 同时加载时生效。[槽位测试](src/test/java/dev/eotp/core/compat/lychee/ConversionSlotsTest.java)覆盖流体、带组件的物品、容器返还和双触发物。
 
 ## 构建
 
